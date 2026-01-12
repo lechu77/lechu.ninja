@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html  >
+<head>
+  <!-- Site made with Mobirise Website Builder v5.3.10, https://mobirise.com -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Mobirise v5.3.10, mobirise.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="shortcut icon" href="assets/images/aws-ninja-150x150.png" type="image/x-icon">
+  <meta name="description" content="Lechu@AWS">
+  
+  
+  <title>https://aws.lechu.ninja</title>
+  <link rel="stylesheet" href="assets/web/assets/mobirise-icons2/mobirise2.css">
+  <link rel="stylesheet" href="assets/web/assets/mobirise-icons/mobirise-icons.css">
+  <link rel="stylesheet" href="assets/tether/tether.min.css">
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-reboot.min.css">
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="assets/dropdown/css/style.css">
+  <link rel="stylesheet" href="assets/datatables/data-tables.bootstrap4.min.css">
+  <link rel="stylesheet" href="assets/socicon/css/styles.css">
+  <link rel="stylesheet" href="assets/theme/css/style.css">
+  <link rel="preload" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap"></noscript>
+  <link rel="preload" href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"></noscript>
+  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css" type="text/css">
+  
+  
+  
+  
+</head>
+<body>
+  
+  <section class="menu cid-sDVwVf7Lgt" once="menu" id="menu1-i">
+
+    
+
+    <nav class="navbar navbar-dropdown beta-menu align-items-center navbar-fixed-top navbar-toggleable-sm">
+        
+        <div class="menu-bottom">
+
+            <div class="menu-logo">
+                <div class="navbar-brand">
+                <span class="navbar-logo">
+                    <a href="https://aws.lechu.ninja/">
+                        <img src="assets/images/aws-ninja-150x150.png" alt="Lechu@AWS" style="height: 4.7rem;">
+                    </a>
+                </span>
+                <span class="navbar-caption-wrap"><a href="https://aws.lechu.ninja" class="brand-link mbr-white text-primary display-5">lechu.ninja</a></span>
+                </div>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav nav-dropdown js-float-line" data-app-modern-menu="true"><li class="nav-item">
+                        <a class="nav-link link mbr-white text-primary display-4" href="index.html#features7-3"><span class="mobi-mbri mobi-mbri-idea mbr-iconfont mbr-iconfont-btn"></span>
+                           
+                            Consejos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link link mbr-white text-primary display-4" href="index.html#table1-w"><span class="mobi-mbri mobi-mbri-features mbr-iconfont mbr-iconfont-btn"></span>
+                           &nbsp;Recursos</a>
+                    </li></ul>
+                <div class="navbar-buttons mbr-section-btn"><a class="btn btn-sm btn-primary display-4" href="https://linkedin.com/in/Lechu" target="_blank"><span class="socicon socicon-linkedin mbr-iconfont mbr-iconfont-btn"></span>
+                    
+                        /in/Lechu</a> <a class="btn btn-sm btn-primary display-4" href="https://twitter.com/Lechu" target="_blank"><span class="socicon socicon-twitter mbr-iconfont mbr-iconfont-btn"></span>
+                    
+                        @Lechu</a></div>
+            </div>
+        </div>
+    </nav>
+</section>
+
+<section class="header1 cid-sDTwg8pXCx mbr-parallax-background" id="header1-4">
+
+    
+
+    <div class="mbr-overlay" style="opacity: 0;">
+    </div>
+
+    <div class="container">
+        <div class="media-container-row">
+            <div class="media-content" style="width: 55%;">
+                <h1 class="mbr-section-title align-left mbr-white pb-3 mbr-fonts-style display-1">Gracias por visitar&nbsp;<strong>lechu.ninja</strong></h1>
+                <div class="mbr-section-text mbr-white pb-3 align-left ">
+                    <p class="mbr-text mbr-fonts-style display-5">Son recomendaciones personales basadas en mi propia experiencia, para todos los niveles de certificación AWS. Dichas recomendaciones <strong><em>no son oficiales de AWS</em></strong> sino de mí mismo, y pueden no aplicar a todas las personas.<br>-entre bajo su propio riesgo-</p>
+                </div>
+                <div class="mbr-section-btn"><a class="btn btn-md btn-bgr btn-secondary display-4" href="https://aws.amazon.com/certification" target="_blank">Guía oficial de AWS</a>
+                    <a class="btn btn-md btn-bgr btn-primary display-4" href="index.html#features7-3">Consejos lechu.ninja</a></div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<section class="features7 cid-sDTvyTXYbx" id="features7-3">
+
+    
+
+    
+
+    <div class="container">
+        <div class="media-container-row">
+            <div class="mbr-figure mb-4 mb-5" style="width: 72%;">
+                <img src="assets/images/13.jpg" alt="Mobirise">
+            </div>
+            <div class="counter-container media-content mb-4">
+                <h2 class="mb-4 mbr-fonts-style display-2">Primero <strong>lo primero:</strong></h2>
+                <h3 class="mbr-section-subtitle mbr-fonts-style mb-5 display-5"><strong>“No existe”</strong> un <strong>“recurso único”</strong> que asegure la aprobación del examen, en pocas palabras, no tenemos un comodín que con sólo “mirar un video” o “leer un libro” o hacer/asistir a tal o cual curso nos asegure la certificación, sino el uso y combinación de material y recursos que voy nombrar y a detallar a continuación, y como bien remarqué, no todo aplica a todas las personas, busquen y usen sus propios recursos.<br><br>Esta guía es extensa, si quieren aprobar el examen lean <strong>TODO</strong>.<br><br>Lo primero que tienen que hacer al menos una vez, es el mejor recurso que tengamos a la mano (ver abajo) que cubra de manera completa la currícula especificada en el sitio oficial de AWS Certification, sea libro oficial, training oficial o no-oficial.<br><br>Luego <strong>ejecutar</strong> y <strong>repetir&nbsp;</strong>estos <strong>4 pasos</strong>:</h3>
+                <div class="mb-5 half-list">
+                    <h4 class="list-counter">01.</h4>
+                    <h3 class="mb-3 content-list-title mbr-fonts-style display-5"><a href="index.html#content2-r" class="text-primary">Practicar</a></h3>
+                    <p class="mbr-fonts-style display-7"></p>
+                </div><!--
+                --><div class="mb-5 half-list">
+                    <h4 class="list-counter">02.</h4>
+                    <h3 class="mb-3 content-list-title mbr-fonts-style display-5"><a href="index.html#content2-s" class="text-primary">Reforzar</a></h3>
+                    <p class="mbr-fonts-style display-7"></p>
+                </div><!--
+                --><div class="mb-5 half-list">
+                    <h4 class="list-counter">03.</h4>
+                    <h3 class="mb-3 content-list-title mbr-fonts-style display-5"><a href="index.html#content2-t" class="text-primary">Descartar</a></h3>
+                    <p class="mbr-fonts-style display-7"></p>
+                </div><!--
+                --><div class="mb-5 half-list">
+                <h4 class="list-counter">04.</h4>
+                <h3 class="mb-3 content-list-title mbr-fonts-style display-5"><a href="index.html#content2-u" class="text-primary">Repetir</a></h3>
+                <p class="mbr-fonts-style display-7"></p>
+            </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mbr-section article content1 cid-sDVEkTS4a6" id="content2-r">
+
+     
+
+    <div class="container">
+        <div class="media-container-row">
+            <div class="mbr-text col-12 col-md-8">
+                <p class="mbr-fonts-style block-text display-7"><strong>01. Practicar<br></strong>Refiere a hacer exámenes de práctica (tantas veces puedan), esto nos va a ayudar, no sólo a entrenar la experiencia de examen, sino también a identificar las áreas y dominios en las que tenemos que mejorar y reforzar (punto de abajo). Hay muchos recursos para esto (ver abajo), lo que les recomiendo es que no pierdan tiempo en comprar dumps de preguntas/respuestas, ya que son caros, y no sirven; el pool de preguntas de examen va de 600 a 800 y van cambiando constantemente, lo único que sabemos, es que no hay preguntas que incluyan servicios lanzados en AWS hace menos de 6 meses, y si estudian desde un dump, van a estar generando una falsa expectativa de conocimiento. Para esto les recomiendo Los exámenes de prueba de proveedores conocidos que lo que ofrecen es una experiencia de examen muy parecida a la del examen real, hay proveedores en el que pueden hacer los exámenes cuantas veces quieran, pero tengan cuidado en aprender/responder las preguntas de memoria, ya que también estarán generando una falta expectativa, ej: Si el practice exam que obtuvieron les da 5 examenes, sepan si hacen 10 veces el examen 1, el examen será siempre el mismo, esto no se los recomiendo, hagan primero el examen1, y luego examen2, a no ser que el proveedor les haga preguntas random en cada examen que hagan.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mbr-section article content1 cid-sDVErONYv9" id="content2-s">
+
+     
+
+    <div class="container">
+        <div class="media-container-row">
+            <div class="mbr-text col-12 col-md-8">
+                <p class="mbr-fonts-style block-text display-7"><strong>02. Reforzar<br></strong>&nbsp;Llegado a este punto nos enfocamos sólo en reforzar los conocimientos que obtuvimos en la etapa de estudio, y ustedes ya pasaron por la etapa en donde hicieron un training completo, y luego realizaron un examen de prueba en donde se espera saquen entre 40% y 60%. En este punto no hagan caso a la puntuación, saquen 60% u 80%, éste primer examen de practica les está indicando cuáles son las áreas/dominios que tienen que repasar (abajo les dejo recursos de repaso), al mismo tiempo, sabiendo que en unos días van a volver a dar otro examen de practica ustedes se tienen que enfocar sólo en los puntos de mejora para que en su próximo examen saquen u par de puntos mas que el anterior. Para reforzar sus conocimientos, les recomiendo utilizar un recurso diferente al que usaron para la etapa de estudio.<br></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mbr-section article content1 cid-sDVEsfFrCB" id="content2-t">
+
+     
+
+    <div class="container">
+        <div class="media-container-row">
+            <div class="mbr-text col-12 col-md-8">
+                <p class="mbr-fonts-style block-text display-7"><strong>03. Descartar<br></strong>Acá viene la parte mas complicada de mis recomendaciones, por que es algo muy personal de cada uno. Con descartar, me refiero a que van a encontrar algún/os temas de los cuales ustedes no tienen interés en aprender, o es un tema complicado que simplemente, no les entra en la cabeza. Bien, ese tema, se los recomiendo descartar. Estudien directamente con qué otro servicio AWS se acopla, un profundicen los puntos de interés de la arquitectura (seguridad, escalamiento, costos) y lo demás lo descartan, no pierdan tiempo en algo que intentaron aprender en la etapa de estudio y refuerzo, si luego de algunos exámenes de práctica detectan fallas en algún tema recurrente, mi recomendación es que lo descarten.<br></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mbr-section article content1 cid-sDVEskkukn" id="content2-u">
+
+     
+
+    <div class="container">
+        <div class="media-container-row">
+            <div class="mbr-text col-12 col-md-8">
+                <p class="mbr-fonts-style block-text display-7"><strong>04 .Repetir<br></strong>Este apartado lo uso sólo para aclarar que mi recomendación es que el training del curso lo hagan sólo una vez, y luego repitan practica y refuerzo hasta que se sientan cómodos para ir a certificar.<br></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-table cid-sDVGhB6p01" id="table1-w">
+
+  
+  
+  <div class="container container-table">
+      <h2 class="mbr-section-title mbr-fonts-style align-center pb-3 display-2">
+          Recursos</h2>
+      <h3 class="mbr-section-subtitle mbr-fonts-style align-center pb-5 mbr-light display-5"><strong>EXTRA TIP:</strong> Si no naciste en USA y/o Inglaterra, sos elegible para habilitar 30 minutos extras gracias al perk ESL (English as Second Language) que te da AWS por no hablar la lengua anglosajona, siguiendo los pasos detallados en:<br><a href="https://aws.amazon.com/es/certification/policies/before-testing" class="text-primary" target="_blank">https://aws.amazon.com/es/certification/policies/before-testing</a><br><br><strong>TIP ESL:</strong> Si ya rendiste (y aprobaste) una certificación AWS (cualquiera), significa que te hiciste acreedor de un descuento del 50% para tu próxima certificación y también un examen de prueba <strong>"oficial"</strong>&nbsp;de AWS, el cual es una versión reducida del examen real y consta de "<strong>preguntas reales"</strong> del examen, siguiendo los pasos detallados en:<br><a href="https://aws.amazon.com/certification/benefits/" class="text-primary" target="_blank">https://aws.amazon.com/certification/benefits</a><div><br></div><div><strong>OTRO TIP:</strong> Si trabajas en una gran corporación, es muy probable que ya tengas acceso a plataformas de e-learning detalladas acá abajo, preguntale a tu gerente cómo conseguir acceso<br></div></h3>
+      <div class="table-wrapper">
+        <div class="container scroll">
+          <table class="table" cellspacing="0">
+            <thead>
+              <tr class="table-heads ">
+                  
+                  
+                  
+                  
+              <th class="head-item mbr-fonts-style display-7">
+                      TIPO</th><th class="head-item mbr-fonts-style display-7">
+                      NOMBRE</th><th class="head-item mbr-fonts-style display-7">TIPO</th><th class="head-item mbr-fonts-style display-7">LINK</th><th class="head-item mbr-fonts-style display-7">RATE (personal)</th></tr>
+            </thead>
+            <tbody>
+              
+              
+              
+              
+            <tr> 
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Training</td><td class="body-item mbr-fonts-style display-7">Stephane Maarek</td><td class="body-item mbr-fonts-style display-7">Online (watch and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://courses.datacumulus.com" class="text-primary" target="_blank">https://courses.datacumulus.com</a></td><td class="body-item mbr-fonts-style display-7">🥷 🥷 🥷 🥷 🥷</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Practice</td><td class="body-item mbr-fonts-style display-7">Tutorials Dojo (Jon Bonso)</td><td class="body-item mbr-fonts-style display-7">Online (practice and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://portal.tutorialsdojo.com/shop/" class="text-primary" target="_blank">https://portal.tutorialsdojo.com/shop/</a></td><td class="body-item mbr-fonts-style display-7">🥷 🥷 🥷 🥷 🥷</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Training</td><td class="body-item mbr-fonts-style display-7">a Cloud Guru</td><td class="body-item mbr-fonts-style display-7">Online (watch and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://acloudguru.com/" class="text-primary" target="_blank">https://acloudguru.com/</a></td><td class="body-item mbr-fonts-style display-7">🥷 🥷 🥷 🥷&nbsp;</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Practice</td><td class="body-item mbr-fonts-style display-7">a Cloud Guru</td><td class="body-item mbr-fonts-style display-7">Online (practice and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://acloudguru.com/" class="text-primary" target="_blank">https://acloudguru.com/</a></td><td class="body-item mbr-fonts-style display-7">🥷 🥷 🥷 🥷&nbsp;</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Training</td><td class="body-item mbr-fonts-style display-7">Cloud Academy</td><td class="body-item mbr-fonts-style display-7">Online (watch and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://cloudacademy.com/" class="text-primary" target="_blank">https://cloudacademy.com/</a></td><td class="body-item mbr-fonts-style display-7">🥷 🥷 🥷 🥷&nbsp;</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Practice</td><td class="body-item mbr-fonts-style display-7">Cloud Academy</td><td class="body-item mbr-fonts-style display-7">Online (practice and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://cloudacademy.com/" class="text-primary" target="_blank">https://cloudacademy.com/</a></td><td class="body-item mbr-fonts-style display-7">🥷 🥷 🥷 🥷&nbsp;</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Training</td><td class="body-item mbr-fonts-style display-7">Whizlabs</td><td class="body-item mbr-fonts-style display-7">Online (watch and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://www.whizlabs.com/" class="text-primary" target="_blank">https://www.whizlabs.com/</a></td><td class="body-item mbr-fonts-style display-7">n/a</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Practice</td><td class="body-item mbr-fonts-style display-7">Whizlabs</td><td class="body-item mbr-fonts-style display-7">Online (practice and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://www.whizlabs.com/" class="text-primary" target="_blank">https://www.whizlabs.com/</a></td><td class="body-item mbr-fonts-style display-7">🥷 🥷 🥷</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Practice</td><td class="body-item mbr-fonts-style display-7">AWS Oficial</td><td class="body-item mbr-fonts-style display-7">Online (practice and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://www.aws.training/" class="text-primary" target="_blank">https://www.aws.training/</a></td><td class="body-item mbr-fonts-style display-7">¯\_(ツ)_/¯&nbsp;</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Training</td><td class="body-item mbr-fonts-style display-7">AWS Oficial</td><td class="body-item mbr-fonts-style display-7">Online/Instructor/etc</td><td class="body-item mbr-fonts-style display-7"><a href="https://www.aws.training/" class="text-primary" target="_blank">https://www.aws.training/</a></td><td class="body-item mbr-fonts-style display-7">¯\_(ツ)_/¯&nbsp;</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Training</td><td class="body-item mbr-fonts-style display-7">YouTube Oficial</td><td class="body-item mbr-fonts-style display-7">Online (watch and learn)</td><td class="body-item mbr-fonts-style display-7"><a href="https://youtube.com/user/AmazonWebServices" class="text-primary" target="_blank">https://youtube.com/user/AmazonWebServices</a></td><td class="body-item mbr-fonts-style display-7">¯\_(ツ)_/¯</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Hands On</td><td class="body-item mbr-fonts-style display-7">GitHub Oficial</td><td class="body-item mbr-fonts-style display-7">Hands-On real</td><td class="body-item mbr-fonts-style display-7"><a href="https://github.com/aws-samples" class="text-primary" target="_blank">https://github.com/aws-samples</a></td><td class="body-item mbr-fonts-style display-7">¯\_(ツ)_/¯</td></tr><tr>
+                
+                
+                
+                
+              <td class="body-item mbr-fonts-style display-7">Hands On</td><td class="body-item mbr-fonts-style display-7">GitHub Oficial</td><td class="body-item mbr-fonts-style display-7">Hands-On real</td><td class="body-item mbr-fonts-style display-7"><a href="https://github.com/awslabs" class="text-primary" target="_blank">https://github.com/awslabs</a></td><td class="body-item mbr-fonts-style display-7">¯\_(ツ)_/¯</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+</section>
+
+<section class="cid-sDVP3IGJXf" id="footer1-y">
+
+    
+
+    
+
+    <div class="container">
+        <div class="media-container-row">
+            <div class="col-md-4 col-lg-4 logo-footer mb-3 mt-3 align-center">
+                <a href="https://aws.lechu.ninja/"><img class="img-logo-footer" src="assets/images/tux-transp-96x112.png" alt="Lechu sysadmin4ever"></a>
+                <p class="text-logo-footer mbr-fonts-style mb-0 display-5">sysadmin4ever</p>
+            </div>
+            <div class="col-md-4 col-lg-5 copyright mb-3 mt-3">
+                <p class="mb-0 text-copyright mbr-fonts-style display-7">
+                    © Copyright Lechu - my opinions my own</p>
+            </div>
+            <div class="social-list pl-0 mb-0 col-md-4 col-lg-3 align-center social-btns mb-3 mt-3">
+                <a href="https://linkedin.com/in/Lechu" target="_blank">
+                    <span class="px-2 mbr-iconfont mbr-iconfont-social socicon-linkedin socicon"></span>
+                </a>
+                <a href="https://twitter.com/Lechu" target="_blank">
+                    <span class="px-2 mbr-iconfont mbr-iconfont-social socicon-twitter socicon"></span>
+                </a>
+                <a href="https://credly.com/users/Lechu" target="_blank">
+                    <span class="px-2 mbr-iconfont mbr-iconfont-social mobi-mbri-key mobi-mbri"></span>
+                </a>
+                <a href="https://www.youtube.com/c/mobirise" target="_blank">
+                    
+                </a>
+                <a href="https://plus.google.com/u/0/+Mobirise" target="_blank">
+                    
+                </a>
+                <a href="https://www.behance.net/Mobirise" target="_blank">
+                    
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<script src="assets/web/assets/jquery/jquery.min.js"></script>
+  <script src="assets/popper/popper.min.js"></script>
+  <script src="assets/tether/tether.min.js"></script>
+  <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+  <script src="assets/smoothscroll/smooth-scroll.js"></script>
+  <script src="assets/parallax/jarallax.min.js"></script>
+  <script src="assets/dropdown/js/script.min.js"></script>
+  <script src="assets/touchswipe/jquery.touch-swipe.min.js"></script>
+  <script src="assets/datatables/jquery.data-tables.min.js"></script>
+  <script src="assets/datatables/data-tables.bootstrap4.min.js"></script>
+  <script src="assets/theme/js/script.js"></script>
+  
+  
+  
+</body>
+</html>
