@@ -62,7 +62,7 @@
     <div class="corner corner-br" aria-hidden="true"></div>
 
     <!-- Classified stamp -->
-    <div class="classified-stamp" aria-hidden="true" data-i18n-aria="hero.classified">CLASSIFIED</div>
+    <div class="classified-stamp" aria-hidden="true" data-i18n="hero.classified">CLASSIFIED</div>
 
     <!-- Ninja logo -->
     <div class="hero-ninja" aria-hidden="true">
@@ -141,13 +141,18 @@
   </header>
 
   <!-- ═══════════════════════════════════════════════
-       PLACEHOLDER SECTIONS (coming next steps)
+       MAIN SECTIONS
   ════════════════════════════════════════════════ -->
   <main id="main-content">
 
     <section id="ops" class="section">
-      <details>
+      <details open>
         <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="ops.title">AWS MISSION LOG</span></summary>
+
+        <div class="section-sub-header">
+          <span class="section-tag" data-i18n="ops.tag">FIELD OPERATIONS</span>
+          <p class="section-sub" data-i18n="ops.sub">7 years · 5 roles · LATAM &amp; EMEA</p>
+        </div>
 
       <div class="timeline">
 
@@ -264,9 +269,15 @@
       </div><!-- /timeline -->
       </details>
     </section>
+
     <section id="intel" class="section">
-      <details>
+      <details open>
         <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="intel.title">DISPATCHES FROM THE FIELD</span></summary>
+
+        <div class="section-sub-header">
+          <span class="section-tag" data-i18n="intel.tag">INTEL &amp; PUBLICATIONS</span>
+          <p class="section-sub" data-i18n="intel.sub">AWS blog posts, articles &amp; community content</p>
+        </div>
 
       <div class="intel-grid">
 
@@ -362,9 +373,15 @@
       </div><!-- /intel-grid -->
       </details>
     </section>
+
     <section id="arsenal" class="section">
-      <details>
+      <details open>
         <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="arsenal.title">CERTIFICATIONS</span></summary>
+
+        <div class="section-sub-header">
+          <span class="section-tag" data-i18n="arsenal.tag">ARSENAL</span>
+          <p class="section-sub" data-i18n="arsenal.sub">AWS certified — verify on Credly</p>
+        </div>
 
       <div class="arsenal-grid">
 
@@ -438,9 +455,15 @@
       </p>
       </details>
     </section>
+
     <section id="certguide" class="section">
-      <details>
+      <details open>
         <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="cg.title">GUÍA DE CERTIFICACIONES</span></summary>
+
+        <div class="section-sub-header">
+          <span class="section-tag" data-i18n="cg.tag">CERT GUIDE</span>
+          <p class="section-sub" data-i18n="cg.sub">Personal recommendations · unofficial · use at your own risk</p>
+        </div>
 
       <!-- Strategy -->
       <div class="cg-block">
@@ -563,11 +586,15 @@
 
       </details>
     </section>
-      <div class="section-header">
-        <span class="section-tag" data-i18n="comms.tag">FIELD COMMS</span>
-        <h2 class="section-title" data-i18n="comms.title">ESTABLISH CONTACT</h2>
-        <p class="section-sub" data-i18n="comms.sub">Links, profiles &amp; resources</p>
-      </div>
+
+    <section id="comms" class="section">
+      <details open>
+        <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="comms.title">ESTABLISH CONTACT</span></summary>
+
+        <div class="section-sub-header">
+          <span class="section-tag" data-i18n="comms.tag">FIELD COMMS</span>
+          <p class="section-sub" data-i18n="comms.sub">Links, profiles &amp; resources</p>
+        </div>
 
       <div class="comms-grid">
 
@@ -608,6 +635,7 @@
         </a>
 
       </div>
+      </details>
     </section>
 
   </main>
@@ -636,5 +664,4 @@
 
   <script src="assets/theme/js/ninja.js"></script>
 </body>
-
 </html>

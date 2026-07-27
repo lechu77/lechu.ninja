@@ -12,6 +12,7 @@ const STRINGS = {
     'nav.arsenal':       'ARSENAL',
     'nav.certguide':     'GUÍA CERTS',
     'nav.comms':         'COMMS',
+    'hero.classified':   'CLASIFICADO',
     'hero.pre':          'PERFIL DE AGENTE · DIVISIÓN CLOUD',
     'hero.role':         'Sr. Cloud Optimization Specialist SA',
     'hero.geo':          'BUENOS AIRES & MADRID',
@@ -25,7 +26,6 @@ const STRINGS = {
     'footer.current':    'Lead Cybersecurity Architect @ Siemens',
     'footer.prev':       'Anteriormente: Sr. Cloud Optimization Specialist SA @ Amazon Web Services (2018–2024)',
     'footer.disclaimer': 'opiniones personales',
-    'footer.tag':        'SysAdmin4ever · Cloud Ninja · AWS 2018–2024',
     'footer.tag':        'SysAdmin4ever · Cloud Ninja · AWS 2018–2024',
     // Field Operations
     'ops.tag':        'OPERACIONES DE CAMPO',
@@ -108,6 +108,7 @@ const STRINGS = {
     'nav.arsenal':       'ARSENAL',
     'nav.certguide':     'CERT GUIDE',
     'nav.comms':         'COMMS',
+    'hero.classified':   'CLASSIFIED',
     'hero.pre':          'AGENT PROFILE · CLOUD DIVISION',
     'hero.role':         'Sr. Cloud Optimization Specialist SA',
     'hero.geo':          'BUENOS AIRES & MADRID',
@@ -308,8 +309,26 @@ function initGlitch() {
 function initNav() {
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
-      const t = document.querySelector(a.getAttribute('href'));
-      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      const href = a.getAttribute('href');
+      if (href === '#') return;
+      const t = document.querySelector(href);
+      if (t) {
+        e.preventDefault();
+        const d = t.querySelector('details');
+        if (d && !d.open) {
+          d.open = true;
+          const s = d.querySelector('summary');
+          if (s) s.setAttribute('data-open', 'true');
+        }
+        t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  document.querySelectorAll('details').forEach(d => {
+    d.addEventListener('toggle', () => {
+      const s = d.querySelector('summary');
+      if (s) s.setAttribute('data-open', String(d.open));
     });
   });
 
