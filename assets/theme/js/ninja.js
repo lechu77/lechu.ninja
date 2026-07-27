@@ -252,6 +252,68 @@ function initNav() {
   });
 }
 
+/* ── Split-Flap Counter Engine ───────────────────────────────── */
+const DIGITS  = ['0','1','2','3','4','5','6','7','8','9'];
+const FLAP_MS = 90; // ms per half-flip
+
+class StatFlap {
+  constructor(el) {
+    this.el       = el;
+    this.current  = '0';
+    this.target   = '0';
+    this.flipping = false;
+    this._steady();
+  }
+
+  _steady() {
+    this.el.innerHTML =
+      `<div class="flap-half top"><span>${this.current}</span></div>` +
+      `<div class="flap-half bottom"><span>${this.current}</span></div>`;
+  }
+
+  _nextDigit(d) {
+    return DIGITS[(DIGITS.indexOf(d) + 1) % DIGITS.length];
+  }
+
+  _flip() {
+    this.flipping = true;
+    const next = this._nextDigit(this.current);
+
+    this.el.innerHTML =
+      `<div class="flap-half top"><span>${next}</span></div>` +
+      `<div class="flap-half bottom"><span>${this.current}</span></div>` +
+      `<div class="flap-half top flip-top"><span>${this.current}</span></div>` +
+      `<div class="flap-half bottom flip-bottom"><span>${next}</span></div>`;
+
+    setTimeout(() => {
+      this.current = next;
+      if (this.current === this.target) {
+        this.flipping = false;
+        this._steady();
+      } else {
+        this._flip();
+      }
+    }, FLAP_MS * 2);
+  }
+
+  setTarget(n) {
+    this.target = String(n);
+    if (!this.flipping && this.current !== this.target) this._flip();
+  }
+}
+
+function initCounters() {
+  const els = document.querySelectorAll('.flap[data-target]');
+  if (!els.length) return;
+
+  const flaps = Array.from(els).map(el => new StatFlap(el));
+
+  flaps.forEach((flap, i) => {
+    const target = parseInt(flap.el.dataset.target, 10);
+    setTimeout(() => flap.setTarget(target), 1800 + i * 200);
+  });
+}
+
 /* ── Initialization ──────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
   const savedTheme = localStorage.getItem('theme');
@@ -276,4 +338,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initGlitch();
   initNav();
+  initCounters();
 });
