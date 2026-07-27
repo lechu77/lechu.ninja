@@ -1,10 +1,11 @@
 /* ══════════════════════════════════════════════════════════════
    lechu.ninja — NINJA.JS
+   Matching lechu.dev feature set & aesthetics 1:1
    ══════════════════════════════════════════════════════════════ */
 
 'use strict';
 
-/* ── i18n ─────────────────────────────────────────────────────── */
+/* ── i18n STRINGS ────────────────────────────────────────────── */
 const STRINGS = {
   es: {
     'nav.ops':           'OPERACIONES',
@@ -12,23 +13,17 @@ const STRINGS = {
     'nav.arsenal':       'ARSENAL',
     'nav.certguide':     'GUÍA CERTS',
     'nav.comms':         'COMMS',
-    'hero.classified':   'CLASIFICADO',
-    'hero.pre':          'PERFIL DE AGENTE · DIVISIÓN CLOUD',
     'hero.role':         'Sr. Cloud Optimization Specialist SA',
     'hero.geo':          'BUENOS AIRES & MADRID',
     'hero.stat.years':   'AÑOS',
     'hero.stat.roles':   'ROLES',
     'hero.stat.certs':   'CERTS',
     'hero.stat.regions': 'REGIONES',
-    'hero.cta.primary':  'VER MISIÓN',
-    'hero.cta.secondary':'GUÍA DE CERTS',
-    'hero.scroll':       'SCROLL',
     'footer.current':    'Lead Cybersecurity Architect @ Siemens',
     'footer.prev':       'Anteriormente: Sr. Cloud Optimization Specialist SA @ Amazon Web Services (2018–2024)',
     'footer.disclaimer': 'opiniones personales',
     'footer.tag':        'SysAdmin4ever · Cloud Ninja · AWS 2018–2024',
     // Field Operations
-    'ops.tag':        'OPERACIONES DE CAMPO',
     'ops.title':      'REGISTRO DE MISIÓN AWS',
     'ops.sub':        '7 años · 5 roles · LATAM & EMEA',
     'ops.role1.tag':  'ROL 01 · ENTERPRISE',
@@ -42,7 +37,6 @@ const STRINGS = {
     'ops.role5.tag':  'ROL 05 · OPTIMIZACIÓN · FINAL',
     'ops.role5.body': 'Lideré compromisos de optimización cloud en EMEA, ayudando a clientes a reducir costos, mejorar eficiencia y alinear workloads con el AWS Well-Architected Framework a escala.',
     // Intel
-    'intel.tag':          'INTEL & PUBLICACIONES',
     'intel.title':        'DESPACHOS DESDE EL CAMPO',
     'intel.sub':          'Blog posts, artículos y contenido de comunidad AWS',
     'intel.post1.body':   'Co-escrito con Sean MacDonald. Cómo Review Templates permite a los equipos estandarizar y escalar revisiones Well-Architected en múltiples workloads.',
@@ -62,7 +56,6 @@ const STRINGS = {
     'intel.author.title': 'Todos los posts de Matias "Lechu" Siri',
     'intel.author.body':  'Perfil de autor completo en el AWS Cloud Operations Blog.',
     // Arsenal
-    'arsenal.tag':    'ARSENAL',
     'arsenal.title':  'CERTIFICACIONES',
     'arsenal.sub':    'Certificado AWS — verificar en Credly',
     'arsenal.credly': 'Verificar todos los badges en Credly →',
@@ -70,12 +63,10 @@ const STRINGS = {
     'cert.pro':       'PROFESIONAL',
     'cert.assoc':     'ASSOCIATE',
     'cert.recognition':'RECONOCIMIENTO AWS',
-    'cert.verify':    'VERIFICAR →',
     // Cert Guide
-    'cg.tag':          'GUÍA DE CERTS',
     'cg.title':        'GUÍA DE CERTIFICACIONES',
     'cg.sub':          'Recomendaciones personales · no oficiales · usá bajo tu propio riesgo',
-    'cg.s1.title':     'LO PRIMERO: la estrategia',
+    'cg.s1.title':     '01. LO PRIMERO: la estrategia',
     'cg.s1.lead':      '"No existe un recurso único que asegure la aprobación. Esta guía es extensa — si querés aprobar, leé TODO."',
     'cg.step1.title':  'PRACTICAR',
     'cg.step1.body':   'Hacé exámenes de práctica (tantas veces como puedas) para entrenar la experiencia y detectar áreas de mejora. No pierdas tiempo con dumps.',
@@ -85,11 +76,11 @@ const STRINGS = {
     'cg.step3.body':   'Si un tema no te interesa o es demasiado complicado, estudiá cómo se acopla a otros servicios y descartá lo demás.',
     'cg.step4.title':  'REPETIR',
     'cg.step4.body':   'El training del curso se hace una vez. Luego repetí práctica y refuerzo hasta sentirte cómodo.',
-    'cg.s2.title':     'TIPS EXTRA',
+    'cg.s2.title':     '02. TIPS EXTRA',
     'cg.tip1':         '30 minutos extras por no hablar inglés nativo. Pedilo al registrarte.',
     'cg.tip2':         'Si ya aprobaste uno, tenés descuento para el siguiente examen.',
     'cg.tip3':         'Consultá con tu empresa si tienen acceso a e-learning o vouchers.',
-    'cg.s3.title':     'RECURSOS RECOMENDADOS',
+    'cg.s3.title':     '03. RECURSOS RECOMENDADOS',
     'cg.th.type':      'TIPO',
     'cg.th.name':      'NOMBRE',
     'cg.th.link':      'LINK',
@@ -98,7 +89,6 @@ const STRINGS = {
     'cg.practice':     'Practice',
     'cg.official':     'Official',
     // Field Comms
-    'comms.tag':   'FIELD COMMS',
     'comms.title': 'ESTABLECER CONTACTO',
     'comms.sub':   'Links, perfiles y recursos',
   },
@@ -108,23 +98,17 @@ const STRINGS = {
     'nav.arsenal':       'ARSENAL',
     'nav.certguide':     'CERT GUIDE',
     'nav.comms':         'COMMS',
-    'hero.classified':   'CLASSIFIED',
-    'hero.pre':          'AGENT PROFILE · CLOUD DIVISION',
     'hero.role':         'Sr. Cloud Optimization Specialist SA',
     'hero.geo':          'BUENOS AIRES & MADRID',
     'hero.stat.years':   'YEARS',
     'hero.stat.roles':   'ROLES',
     'hero.stat.certs':   'CERTS',
     'hero.stat.regions': 'REGIONS',
-    'hero.cta.primary':  'VIEW MISSION LOG',
-    'hero.cta.secondary':'CERT GUIDE',
-    'hero.scroll':       'SCROLL',
     'footer.current':    'Lead Cybersecurity Architect @ Siemens',
     'footer.prev':       'Previously: Sr. Cloud Optimization Specialist SA @ Amazon Web Services (2018–2024)',
     'footer.disclaimer': 'opinions my own',
     'footer.tag':        'SysAdmin4ever · Cloud Ninja · AWS 2018–2024',
     // Field Operations
-    'ops.tag':        'FIELD OPERATIONS',
     'ops.title':      'AWS MISSION LOG',
     'ops.sub':        '7 years · 5 roles · LATAM & EMEA',
     'ops.role1.tag':  'ROLE 01 · ENTERPRISE',
@@ -138,7 +122,6 @@ const STRINGS = {
     'ops.role5.tag':  'ROLE 05 · OPTIMIZATION · FINAL',
     'ops.role5.body': 'Led cloud optimization engagements across EMEA, helping customers reduce costs, improve efficiency, and align workloads with the AWS Well-Architected Framework at scale.',
     // Intel
-    'intel.tag':          'INTEL & PUBLICATIONS',
     'intel.title':        'DISPATCHES FROM THE FIELD',
     'intel.sub':          'AWS blog posts, articles & community content',
     'intel.post1.body':   'Co-authored with Sean MacDonald. How Review Templates enable teams to standardize and scale Well-Architected reviews across multiple workloads.',
@@ -158,7 +141,6 @@ const STRINGS = {
     'intel.author.title': 'All posts by Matias "Lechu" Siri',
     'intel.author.body':  'Full author profile on the AWS Cloud Operations Blog.',
     // Arsenal
-    'arsenal.tag':    'ARSENAL',
     'arsenal.title':  'CERTIFICATIONS',
     'arsenal.sub':    'AWS certified — verify on Credly',
     'arsenal.credly': 'Verify all badges on Credly →',
@@ -166,12 +148,10 @@ const STRINGS = {
     'cert.pro':       'PROFESSIONAL',
     'cert.assoc':     'ASSOCIATE',
     'cert.recognition':'AWS RECOGNITION',
-    'cert.verify':    'VERIFY →',
     // Cert Guide
-    'cg.tag':          'CERT GUIDE',
     'cg.title':        'CERTIFICATION GUIDE',
     'cg.sub':          'Personal recommendations · unofficial · use at your own risk',
-    'cg.s1.title':     'FIRST: the strategy',
+    'cg.s1.title':     '01. FIRST: the strategy',
     'cg.s1.lead':      '"There is no single resource that guarantees passing. This guide is long — if you want to pass, read EVERYTHING."',
     'cg.step1.title':  'PRACTICE',
     'cg.step1.body':   'Take practice exams (as many times as you can) to train for the experience and detect areas for improvement. Don\'t waste time with dumps.',
@@ -181,11 +161,11 @@ const STRINGS = {
     'cg.step3.body':   'If a topic doesn\'t interest you or is too complex, study how it connects to other services and discard the rest.',
     'cg.step4.title':  'REPEAT',
     'cg.step4.body':   'The training course is done once. Then repeat practice and reinforcement until you feel comfortable.',
-    'cg.s2.title':     'EXTRA TIPS',
+    'cg.s2.title':     '02. EXTRA TIPS',
     'cg.tip1':         '30 extra minutes for non-native English speakers. Request it when registering.',
     'cg.tip2':         'If you\'ve already passed one, you get a discount on your next exam.',
     'cg.tip3':         'Check with your company if they have access to e-learning or vouchers.',
-    'cg.s3.title':     'RECOMMENDED RESOURCES',
+    'cg.s3.title':     '03. RECOMMENDED RESOURCES',
     'cg.th.type':      'TYPE',
     'cg.th.name':      'NAME',
     'cg.th.link':      'LINK',
@@ -194,14 +174,12 @@ const STRINGS = {
     'cg.practice':     'Practice',
     'cg.official':     'Official',
     // Field Comms
-    'comms.tag':   'FIELD COMMS',
     'comms.title': 'ESTABLISH CONTACT',
     'comms.sub':   'Links, profiles & resources',
   }
 };
 
 let currentLang  = localStorage.getItem('ninja-lang')  || 'es';
-let currentTheme = localStorage.getItem('ninja-theme') || 'dark';
 
 function applyLang(lang) {
   currentLang = lang;
@@ -215,99 +193,40 @@ function applyLang(lang) {
   if (btn) btn.textContent = lang === 'es' ? '🌐 EN' : '🌐 ES';
 }
 
-function applyTheme(theme) {
-  currentTheme = theme;
-  localStorage.setItem('ninja-theme', theme);
-  document.documentElement.setAttribute('data-theme', theme);
+/* ── Theme Switcher ──────────────────────────────────────────── */
+function setTheme(dark) {
+  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
   const btn = document.getElementById('theme-toggle');
-  if (btn) btn.textContent = theme === 'dark' ? '◐ LIGHT' : '◑ DARK';
+  if (btn) btn.textContent = dark ? '◐ LIGHT' : '◑ DARK';
+  localStorage.setItem('theme', dark ? 'dark' : 'light');
 }
 
-/* ══════════════════════════════════════════════════════════════
-   SPLIT-FLAP — ported from SplitFlapNinjaBoard, digits only
-   ══════════════════════════════════════════════════════════════ */
-const DIGITS  = ['0','1','2','3','4','5','6','7','8','9'];
-const FLAP_MS = 90; // ms per half-flip
+/* ── Font Size Controls ──────────────────────────────────────── */
+const SIZES = [12, 13, 14, 15, 16, 17, 18, 20];
+let sizeIdx = SIZES.indexOf(parseInt(localStorage.getItem('fontSize'), 10) || 14);
+if (sizeIdx === -1) sizeIdx = 2;
 
-class StatFlap {
-  constructor(el) {
-    this.el       = el;
-    this.current  = '0';
-    this.target   = '0';
-    this.flipping = false;
-    this._steady();
-  }
-
-  _steady() {
-    this.el.innerHTML =
-      `<div class="flap-half top"><span>${this.current}</span></div>` +
-      `<div class="flap-half bottom"><span>${this.current}</span></div>`;
-  }
-
-  _nextDigit(d) {
-    return DIGITS[(DIGITS.indexOf(d) + 1) % DIGITS.length];
-  }
-
-  _flip() {
-    this.flipping = true;
-    const next = this._nextDigit(this.current);
-
-    this.el.innerHTML =
-      `<div class="flap-half top"><span>${next}</span></div>` +
-      `<div class="flap-half bottom"><span>${this.current}</span></div>` +
-      `<div class="flap-half top flip-top"><span>${this.current}</span></div>` +
-      `<div class="flap-half bottom flip-bottom"><span>${next}</span></div>`;
-
-    setTimeout(() => {
-      this.current = next;
-      if (this.current === this.target) {
-        this.flipping = false;
-        this._steady();
-      } else {
-        this._flip();
-      }
-    }, FLAP_MS * 2);
-  }
-
-  setTarget(n) {
-    this.target = String(n);
-    if (!this.flipping && this.current !== this.target) this._flip();
-  }
+function applySize(i) {
+  sizeIdx = Math.max(0, Math.min(SIZES.length - 1, i));
+  document.documentElement.style.fontSize = SIZES[sizeIdx] + 'px';
+  localStorage.setItem('fontSize', SIZES[sizeIdx]);
 }
 
-function initCounters() {
-  const els = document.querySelectorAll('.flap[data-target]');
-  if (!els.length) return;
-
-  const flaps = Array.from(els).map(el => new StatFlap(el));
-
-  // CRT reveal: 1.5s delay + 0.9s animation = 2.4s total.
-  // Start flaps at 2.5s, stagger 200ms each.
-  flaps.forEach((flap, i) => {
-    const target = parseInt(flap.el.dataset.target, 10);
-    setTimeout(() => flap.setTarget(target), 2500 + i * 200);
-  });
-}
-
-/* ══════════════════════════════════════════════════════════════
-   GLITCH
-   ══════════════════════════════════════════════════════════════ */
+/* ── Glitch Animation ────────────────────────────────────────── */
 function initGlitch() {
   const el = document.querySelector('.glitch');
   if (!el) return;
   (function schedule() {
     setTimeout(() => {
       el.classList.add('active');
-      setTimeout(() => { el.classList.remove('active'); schedule(); }, 300);
+      setTimeout(() => { el.classList.remove('active'); schedule(); }, 200);
     }, 3000 + Math.random() * 4000);
   })();
 }
 
-/* ══════════════════════════════════════════════════════════════
-   NAV
-   ══════════════════════════════════════════════════════════════ */
+/* ── Navigation & Accordion Sync ─────────────────────────────── */
 function initNav() {
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
+  document.querySelectorAll('.hero-nav a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const href = a.getAttribute('href');
       if (href === '#') return;
@@ -331,42 +250,30 @@ function initNav() {
       if (s) s.setAttribute('data-open', String(d.open));
     });
   });
-
-  const burger = document.getElementById('nav-burger');
-  const nav    = document.querySelector('.topnav');
-  if (burger && nav) {
-    burger.addEventListener('click', () => {
-      const open = nav.classList.toggle('menu-open');
-      burger.setAttribute('aria-expanded', String(open));
-      burger.textContent = open ? '✕' : '☰';
-    });
-  }
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    a.addEventListener('click', () => {
-      document.querySelector('.topnav')?.classList.remove('menu-open');
-      const b = document.getElementById('nav-burger');
-      if (b) { b.setAttribute('aria-expanded', 'false'); b.textContent = '☰'; }
-    });
-  });
 }
 
-/* ══════════════════════════════════════════════════════════════
-   BOOT
-   ══════════════════════════════════════════════════════════════ */
+/* ── Initialization ──────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
-  applyTheme(currentTheme);
+  const savedTheme = localStorage.getItem('theme');
+  setTheme(savedTheme ? savedTheme === 'dark' : true);
+
   applyLang(currentLang);
+  applySize(sizeIdx);
 
-  document.getElementById('theme-toggle')?.addEventListener('click', () =>
-    applyTheme(currentTheme === 'dark' ? 'light' : 'dark'));
+  document.getElementById('theme-toggle')?.addEventListener('click', () => {
+    setTheme(document.documentElement.getAttribute('data-theme') === 'light');
+  });
 
-  document.getElementById('lang-toggle')?.addEventListener('click', () =>
-    applyLang(currentLang === 'es' ? 'en' : 'es'));
+  document.getElementById('lang-toggle')?.addEventListener('click', () => {
+    applyLang(currentLang === 'es' ? 'en' : 'es');
+  });
+
+  document.getElementById('font-inc')?.addEventListener('click', () => applySize(sizeIdx + 1));
+  document.getElementById('font-dec')?.addEventListener('click', () => applySize(sizeIdx - 1));
 
   const yr = document.getElementById('year');
   if (yr) yr.textContent = new Date().getFullYear();
 
-  initCounters();
   initGlitch();
   initNav();
 });

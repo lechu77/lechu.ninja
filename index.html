@@ -1,666 +1,455 @@
 <!DOCTYPE html>
 <html lang="es" data-theme="dark">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-  <link rel="shortcut icon" href="assets/images/aws-ninja-150x150.png" type="image/x-icon">
-  <meta name="description"
-    content="Matías 'Lechu' Siri — Sr. Cloud Optimization Specialist SA @ AWS 2018–2024. Cloud Ninja. LATAM & EMEA.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>lechu.ninja · Cloud Ninja @ AWS</title>
+  <link rel="shortcut icon" href="assets/images/aws-ninja-150x150.png" type="image/x-icon">
+  <meta name="description" content="Matías 'Lechu' Siri — Sr. Cloud Optimization Specialist SA @ AWS (2018–2024). Cloud Ninja. LATAM & EMEA.">
   <link rel="stylesheet" href="assets/theme/css/ninja-style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Oswald:wght@700&display=swap" rel="stylesheet">
 </head>
-
 <body>
+  <div class="scanlines"></div>
+  <div class="crt-flicker"></div>
+  <div id="crt-overlay"></div>
 
-  <!-- CRT power-on overlay -->
-  <div id="crt-overlay" aria-hidden="true"></div>
+  <div class="container">
 
-  <!-- CRT overlay effects -->
-  <div class="crt-scanlines" aria-hidden="true"></div>
-  <div class="crt-flicker" aria-hidden="true"></div>
-  <div class="crt-vignette" aria-hidden="true"></div>
-
-  <!-- ═══════════════════════════════════════════════
-       NAV
-  ════════════════════════════════════════════════ -->
-  <nav class="topnav" role="navigation" aria-label="Main navigation">
-    <a href="#" class="nav-logo" aria-label="lechu.ninja home">
-      <img src="assets/images/aws-ninja-150x150.png" alt="AWS Ninja" class="nav-logo-img">
-      <span class="nav-logo-text">lechu<span class="logo-dot">.</span>ninja</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#ops"       data-i18n="nav.ops">FIELD OPS</a></li>
-      <li><a href="#intel"     data-i18n="nav.intel">INTEL</a></li>
-      <li><a href="#arsenal"   data-i18n="nav.arsenal">ARSENAL</a></li>
-      <li><a href="#certguide" data-i18n="nav.certguide">CERT GUIDE</a></li>
-      <li><a href="#comms"     data-i18n="nav.comms">COMMS</a></li>
-    </ul>
-    <div class="nav-controls">
-      <button id="lang-toggle" class="ctrl-btn" aria-label="Toggle language">🌐 EN</button>
-      <button id="theme-toggle" class="ctrl-btn" aria-label="Toggle theme">◐ LIGHT</button>
-    </div>
-    <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">☰</button>
-  </nav>
-
-  <!-- ═══════════════════════════════════════════════
-       HERO
-  ════════════════════════════════════════════════ -->
-  <header class="hero" role="banner">
-
-    <!-- Background grid lines -->
-    <div class="hero-grid" aria-hidden="true"></div>
-
-    <!-- Animated corner brackets -->
-    <div class="corner corner-tl" aria-hidden="true"></div>
-    <div class="corner corner-tr" aria-hidden="true"></div>
-    <div class="corner corner-bl" aria-hidden="true"></div>
-    <div class="corner corner-br" aria-hidden="true"></div>
-
-    <!-- Classified stamp -->
-    <div class="classified-stamp" aria-hidden="true" data-i18n="hero.classified">CLASSIFIED</div>
-
-    <!-- Ninja logo -->
-    <div class="hero-ninja" aria-hidden="true">
-      <div class="ninja-glow-ring"></div>
-      <img src="assets/images/aws-ninja-150x150.png" alt="AWS Cloud Ninja" class="ninja-img">
-    </div>
-
-    <!-- Title block -->
-    <div class="hero-title-block">
-      <p class="hero-pre" data-i18n="hero.pre">AGENT PROFILE · CLOUD DIVISION</p>
-      <h1 class="glitch" data-text="LECHU.NINJA" aria-label="LECHU.NINJA">LECHU.NINJA</h1>
-      <p class="hero-role">
-        <span class="role-label" data-i18n="hero.role">Sr. Cloud Optimization Specialist SA</span>
-        <span class="role-at">@</span>
-        <span class="role-aws">AWS</span>
-      </p>
-      <p class="hero-tenure blink-slow">[ 2018 &mdash; 2024 · <span data-i18n="hero.geo">BUENOS AIRES &amp; MADRID</span> ]</p>
-    </div>
-
-    <!-- Stats counter — split flap -->
-    <div class="hero-stats" role="list" aria-label="Career stats">
-
-      <div class="stat" role="listitem">
-        <div class="stat-flap"><div class="flap" data-target="7">
-          <div class="flap-half top"><span>0</span></div>
-          <div class="flap-half bottom"><span>0</span></div>
-        </div></div>
-        <span class="stat-label" data-i18n="hero.stat.years">AÑOS</span>
+    <!-- HERO -->
+    <header class="hero">
+      <div class="ninja-hero-badge">
+        <img src="assets/images/aws-ninja-150x150.png" alt="AWS Cloud Ninja" class="ninja-hero-img">
+      </div>
+      <div class="hero-text">
+        <h1 class="glitch" data-text="LECHU.NINJA" aria-label="LECHU.NINJA">LECHU.NINJA</h1>
+        <p class="subtitle">
+          <span data-i18n="hero.role">Sr. Cloud Optimization Specialist SA</span>
+          @ <span class="hl">AWS</span>
+        </p>
+        <p class="tenure blink-slow">[ 2018 &mdash; 2024 · <span data-i18n="hero.geo">BUENOS AIRES &amp; MADRID</span> ]</p>
       </div>
 
-      <div class="stat-sep" aria-hidden="true">//</div>
-
-      <div class="stat" role="listitem">
-        <div class="stat-flap"><div class="flap" data-target="5">
-          <div class="flap-half top"><span>0</span></div>
-          <div class="flap-half bottom"><span>0</span></div>
-        </div></div>
-        <span class="stat-label" data-i18n="hero.stat.roles">ROLES</span>
+      <!-- Stats counter panel -->
+      <div class="hero-stats-panel" role="list">
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">7</span>
+          <span class="stat-label" data-i18n="hero.stat.years">AÑOS</span>
+        </div>
+        <span class="stat-sep">//</span>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">5</span>
+          <span class="stat-label" data-i18n="hero.stat.roles">ROLES</span>
+        </div>
+        <span class="stat-sep">//</span>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">7</span>
+          <span class="stat-label" data-i18n="hero.stat.certs">CERTS</span>
+        </div>
+        <span class="stat-sep">//</span>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">2</span>
+          <span class="stat-label" data-i18n="hero.stat.regions">REGIONES</span>
+        </div>
       </div>
 
-      <div class="stat-sep" aria-hidden="true">//</div>
+      <!-- Hero nav -->
+      <nav class="hero-nav">
+        <a href="#ops" class="nav-btn" data-i18n="nav.ops">FIELD OPS</a>
+        <a href="#intel" class="nav-btn" data-i18n="nav.intel">INTEL</a>
+        <a href="#arsenal" class="nav-btn" data-i18n="nav.arsenal">ARSENAL</a>
+        <a href="#certguide" class="nav-btn" data-i18n="nav.certguide">CERT GUIDE</a>
+        <a href="#comms" class="nav-btn" data-i18n="nav.comms">COMMS</a>
+        <button id="font-inc" class="nav-btn" aria-label="Increase font size">A+</button>
+        <button id="font-dec" class="nav-btn" aria-label="Decrease font size">A−</button>
+        <button id="lang-toggle" class="nav-btn lang-btn" aria-label="Toggle language">🌐 EN</button>
+        <button id="theme-toggle" class="nav-btn theme-btn" aria-label="Toggle theme">◐ LIGHT</button>
+      </nav>
+    </header>
 
-      <div class="stat" role="listitem">
-        <div class="stat-flap"><div class="flap" data-target="7">
-          <div class="flap-half top"><span>0</span></div>
-          <div class="flap-half bottom"><span>0</span></div>
-        </div></div>
-        <span class="stat-label" data-i18n="hero.stat.certs">CERTS</span>
-      </div>
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
 
-      <div class="stat-sep" aria-hidden="true">//</div>
+      <!-- 1. FIELD OPS -->
+      <section id="ops" class="section">
+        <details open>
+          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="ops.title">AWS MISSION LOG</span></summary>
+          <p class="section-sub" data-i18n="ops.sub">7 años · 5 roles · LATAM &amp; EMEA</p>
+          <div class="timeline">
 
-      <div class="stat" role="listitem">
-        <div class="stat-flap"><div class="flap" data-target="2">
-          <div class="flap-half top"><span>0</span></div>
-          <div class="flap-half bottom"><span>0</span></div>
-        </div></div>
-        <span class="stat-label" data-i18n="hero.stat.regions">REGIONES</span>
-      </div>
-
-    </div>
-
-    <!-- CTA buttons -->
-    <div class="hero-cta">
-      <a href="#ops" class="cta-btn cta-primary" data-i18n="hero.cta.primary">VIEW MISSION LOG</a>
-      <a href="#certguide" class="cta-btn cta-secondary" data-i18n="hero.cta.secondary">CERT GUIDE</a>
-    </div>
-
-    <!-- Scroll hint -->
-    <div class="scroll-hint" aria-hidden="true">
-      <span class="scroll-hint-line"></span>
-      <span class="scroll-hint-text" data-i18n="hero.scroll">SCROLL</span>
-      <span class="scroll-hint-line"></span>
-    </div>
-
-  </header>
-
-  <!-- ═══════════════════════════════════════════════
-       MAIN SECTIONS
-  ════════════════════════════════════════════════ -->
-  <main id="main-content">
-
-    <section id="ops" class="section">
-      <details open>
-        <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="ops.title">AWS MISSION LOG</span></summary>
-
-        <div class="section-sub-header">
-          <span class="section-tag" data-i18n="ops.tag">FIELD OPERATIONS</span>
-          <p class="section-sub" data-i18n="ops.sub">7 years · 5 roles · LATAM &amp; EMEA</p>
-        </div>
-
-      <div class="timeline">
-
-        <div class="tl-item">
-          <div class="tl-aside">
-            <span class="tl-period">2018 – 2019</span>
-            <span class="tl-loc">📍 Buenos Aires</span>
-          </div>
-          <div class="tl-connector">
-            <div class="tl-dot"></div>
-            <div class="tl-line"></div>
-          </div>
-          <div class="tl-card">
-            <div class="tl-card-tag" data-i18n="ops.role1.tag">ROLE 01 · ENTERPRISE</div>
-            <h3 class="tl-card-title">Sr. Technical Account Manager</h3>
-            <p class="tl-card-body" data-i18n="ops.role1.body">Guided strategic enterprise customers through cloud adoption, operational excellence, and incident response. Built deep relationships across LATAM accounts and served as the trusted technical voice of AWS.</p>
-            <div class="tl-tags">
-              <span class="tl-skill">Enterprise Support</span>
-              <span class="tl-skill">Cloud Adoption</span>
-              <span class="tl-skill">Incident Response</span>
-              <span class="tl-skill">LATAM</span>
+            <div class="timeline-item">
+              <div class="timeline-tag" data-i18n="ops.role1.tag">ROLE 01 · ENTERPRISE</div>
+              <div class="timeline-year">2018 – 2019 · <span class="location">📍 Buenos Aires</span></div>
+              <div class="timeline-content">
+                <h3>Sr. Technical Account Manager</h3>
+                <p data-i18n="ops.role1.body">Guided strategic enterprise customers through cloud adoption, operational excellence, and incident response. Built deep relationships across LATAM accounts and served as the trusted technical voice of AWS.</p>
+                <div class="tl-tags">
+                  <span class="tl-skill">Enterprise Support</span>
+                  <span class="tl-skill">Cloud Adoption</span>
+                  <span class="tl-skill">Incident Response</span>
+                  <span class="tl-skill">LATAM</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
 
-        <div class="tl-item">
-          <div class="tl-aside">
-            <span class="tl-period">2019 – 2021</span>
-            <span class="tl-loc">📍 Buenos Aires</span>
-          </div>
-          <div class="tl-connector">
-            <div class="tl-dot"></div>
-            <div class="tl-line"></div>
-          </div>
-          <div class="tl-card">
-            <div class="tl-card-tag" data-i18n="ops.role2.tag">ROLE 02 · PARTNERS</div>
-            <h3 class="tl-card-title">Sr. Solutions Architect — Partner Organization</h3>
-            <p class="tl-card-body" data-i18n="ops.role2.body">Enabled AWS partners across LATAM to design and deliver cloud solutions. Focused on Well-Architected best practices, security, and cloud transformation for the partner ecosystem.</p>
-            <div class="tl-tags">
-              <span class="tl-skill">Partner Enablement</span>
-              <span class="tl-skill">Well-Architected</span>
-              <span class="tl-skill">Cloud Architecture</span>
-              <span class="tl-skill">LATAM</span>
+            <div class="timeline-item">
+              <div class="timeline-tag" data-i18n="ops.role2.tag">ROLE 02 · PARTNERS</div>
+              <div class="timeline-year">2019 – 2021 · <span class="location">📍 Buenos Aires</span></div>
+              <div class="timeline-content">
+                <h3>Sr. Solutions Architect — Partner Organization</h3>
+                <p data-i18n="ops.role2.body">Enabled AWS partners across LATAM to design and deliver cloud solutions. Focused on Well-Architected best practices, security, and cloud transformation for the partner ecosystem.</p>
+                <div class="tl-tags">
+                  <span class="tl-skill">Partner Enablement</span>
+                  <span class="tl-skill">Well-Architected</span>
+                  <span class="tl-skill">Cloud Architecture</span>
+                  <span class="tl-skill">LATAM</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
 
-        <div class="tl-item">
-          <div class="tl-aside">
-            <span class="tl-period">2021 – 2022</span>
-            <span class="tl-loc">📍 Buenos Aires</span>
-          </div>
-          <div class="tl-connector">
-            <div class="tl-dot"></div>
-            <div class="tl-line"></div>
-          </div>
-          <div class="tl-card">
-            <div class="tl-card-tag" data-i18n="ops.role3.tag">ROLE 03 · SPECIALIST</div>
-            <h3 class="tl-card-title">Sr. Well-Architected Specialist SA</h3>
-            <p class="tl-card-body" data-i18n="ops.role3.body">Specialized in the AWS Well-Architected Framework. Conducted workload reviews across the six pillars — Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, and Sustainability.</p>
-            <div class="tl-tags">
-              <span class="tl-skill">6 Pillars</span>
-              <span class="tl-skill">Workload Reviews</span>
-              <span class="tl-skill">Risk Assessment</span>
-              <span class="tl-skill">LATAM</span>
+            <div class="timeline-item">
+              <div class="timeline-tag" data-i18n="ops.role3.tag">ROLE 03 · SPECIALIST</div>
+              <div class="timeline-year">2021 – 2022 · <span class="location">📍 Buenos Aires</span></div>
+              <div class="timeline-content">
+                <h3>Sr. Well-Architected Specialist SA</h3>
+                <p data-i18n="ops.role3.body">Specialized in the AWS Well-Architected Framework. Conducted workload reviews across the six pillars — Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, and Sustainability.</p>
+                <div class="tl-tags">
+                  <span class="tl-skill">6 Pillars</span>
+                  <span class="tl-skill">Workload Reviews</span>
+                  <span class="tl-skill">Risk Assessment</span>
+                  <span class="tl-skill">LATAM</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
 
-        <div class="tl-item tl-item--highlight">
-          <div class="tl-aside">
-            <span class="tl-period">2021 – 2024</span>
-            <span class="tl-loc">📍 Madrid &amp; Buenos Aires</span>
-          </div>
-          <div class="tl-connector">
-            <div class="tl-dot tl-dot--hot"></div>
-            <div class="tl-line"></div>
-          </div>
-          <div class="tl-card">
-            <div class="tl-card-tag" data-i18n="ops.role4.tag">ROLE 04 · SECURITY · AoD</div>
-            <h3 class="tl-card-title">Sr. Area of Depth Expert — Cybersecurity (TDIR)</h3>
-            <p class="tl-card-body" data-i18n="ops.role4.body">Subject matter expert in Threat Detection &amp; Incident Response. Advised customers and partners on AWS security services, threat modeling, and incident response architectures using GuardDuty, Security Hub, Detective, and more.</p>
-            <div class="tl-tags">
-              <span class="tl-skill">GuardDuty</span>
-              <span class="tl-skill">Security Hub</span>
-              <span class="tl-skill">Detective</span>
-              <span class="tl-skill">TDIR</span>
-              <span class="tl-skill">LATAM + EMEA</span>
+            <div class="timeline-item highlight">
+              <div class="timeline-tag" data-i18n="ops.role4.tag">ROLE 04 · SECURITY · AoD</div>
+              <div class="timeline-year">2021 – 2024 · <span class="location">📍 Madrid &amp; Buenos Aires</span></div>
+              <div class="timeline-content">
+                <h3>Sr. Area of Depth Expert — Cybersecurity (TDIR)</h3>
+                <p data-i18n="ops.role4.body">Subject matter expert in Threat Detection &amp; Incident Response. Advised customers and partners on AWS security services, threat modeling, and incident response architectures using GuardDuty, Security Hub, Detective, and more.</p>
+                <div class="tl-tags">
+                  <span class="tl-skill">GuardDuty</span>
+                  <span class="tl-skill">Security Hub</span>
+                  <span class="tl-skill">Detective</span>
+                  <span class="tl-skill">TDIR</span>
+                  <span class="tl-skill">LATAM + EMEA</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
 
-        <div class="tl-item tl-item--highlight tl-item--last">
-          <div class="tl-aside">
-            <span class="tl-period">2022 – 2024</span>
-            <span class="tl-loc">📍 Madrid</span>
-          </div>
-          <div class="tl-connector">
-            <div class="tl-dot tl-dot--hot"></div>
-          </div>
-          <div class="tl-card">
-            <div class="tl-card-tag" data-i18n="ops.role5.tag">ROLE 05 · OPTIMIZATION · FINAL</div>
-            <h3 class="tl-card-title">Sr. Cloud Optimization Specialist SA</h3>
-            <p class="tl-card-body" data-i18n="ops.role5.body">Led cloud optimization engagements across EMEA, helping customers reduce costs, improve efficiency, and align workloads with the AWS Well-Architected Framework at scale.</p>
-            <div class="tl-tags">
-              <span class="tl-skill">Cost Optimization</span>
-              <span class="tl-skill">FinOps</span>
-              <span class="tl-skill">Well-Architected</span>
-              <span class="tl-skill">EMEA</span>
+            <div class="timeline-item highlight">
+              <div class="timeline-tag" data-i18n="ops.role5.tag">ROLE 05 · OPTIMIZATION · FINAL</div>
+              <div class="timeline-year">2022 – 2024 · <span class="location">📍 Madrid</span></div>
+              <div class="timeline-content">
+                <h3>Sr. Cloud Optimization Specialist SA</h3>
+                <p data-i18n="ops.role5.body">Led cloud optimization engagements across EMEA, helping customers reduce costs, improve efficiency, and align workloads with the AWS Well-Architected Framework at scale.</p>
+                <div class="tl-tags">
+                  <span class="tl-skill">Cost Optimization</span>
+                  <span class="tl-skill">FinOps</span>
+                  <span class="tl-skill">Well-Architected</span>
+                  <span class="tl-skill">EMEA</span>
+                </div>
+              </div>
             </div>
+
           </div>
-        </div>
+        </details>
+      </section>
 
-      </div><!-- /timeline -->
-      </details>
-    </section>
-
-    <section id="intel" class="section">
-      <details open>
-        <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="intel.title">DISPATCHES FROM THE FIELD</span></summary>
-
-        <div class="section-sub-header">
-          <span class="section-tag" data-i18n="intel.tag">INTEL &amp; PUBLICATIONS</span>
+      <!-- 2. INTEL -->
+      <section id="intel" class="section">
+        <details open>
+          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="intel.title">DISPATCHES FROM THE FIELD</span></summary>
           <p class="section-sub" data-i18n="intel.sub">AWS blog posts, articles &amp; community content</p>
-        </div>
 
-      <div class="intel-grid">
+          <div class="cards">
+            <a href="https://aws.amazon.com/blogs/mt/scale-your-workload-reviews-with-the-new-review-templates-feature-in-the-aws-well-architected-tool/" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BLOG</span> <span>OCT 2023</span></div>
+              <h3>Scale your workload reviews with the new Review Templates feature in the AWS Well-Architected Tool</h3>
+              <p data-i18n="intel.post1.body">Co-authored with Sean MacDonald. How Review Templates enable teams to standardize and scale Well-Architected reviews across multiple workloads.</p>
+              <span class="card-link">READ POST →</span>
+            </a>
 
-        <a href="https://aws.amazon.com/blogs/mt/scale-your-workload-reviews-with-the-new-review-templates-feature-in-the-aws-well-architected-tool/" target="_blank" rel="noopener" class="intel-card intel-card--featured">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--aws">AWS BLOG</span>
-            <span class="intel-date">OCT 2023</span>
+            <a href="https://aws.amazon.com/blogs/mt/scale-aws-well-architected-framework-reviews-with-the-new-consolidated-report/" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BLOG</span> <span>APR 2023</span></div>
+              <h3>Scale AWS Well-Architected Framework Reviews with the new Consolidated Report</h3>
+              <p data-i18n="intel.post2.body">Co-authored with Matthew Bunce. How the Consolidated Report helps organizations prioritize risks and build improvement strategies across multiple workload reviews.</p>
+              <span class="card-link">READ POST →</span>
+            </a>
+
+            <a href="https://builder.aws.com/content/2zh1i5cVcLAO0hGlY1sypMn3i1G/traduciendo-al-espanol-una-serie-clave-sobre-revisiones-well-architected-y-valio-la-pena" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BUILDER</span> <span>ES</span></div>
+              <h3 data-i18n="intel.post3.title">Traduciendo al español una serie clave sobre revisiones Well-Architected — ¿y valió la pena?</h3>
+              <p data-i18n="intel.post3.body">Reflexión sobre el proceso de traducir contenido técnico clave de Well-Architected al español para la comunidad LATAM.</p>
+              <span class="card-link">LEER →</span>
+            </a>
+
+            <a href="https://builder.aws.com/content/2zh1OGjaj7w7ng0l167pZOX7feq/mi-paso-por-cloud-optimization-en-aws-anunciando-una-nueva-funcionalidad" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BUILDER</span> <span>ES</span></div>
+              <h3 data-i18n="intel.post4.title">Mi paso por Cloud Optimization en AWS — anunciando una nueva funcionalidad</h3>
+              <p data-i18n="intel.post4.body">Experiencia personal en el equipo de Cloud Optimization y el anuncio de una nueva funcionalidad del servicio.</p>
+              <span class="card-link">LEER →</span>
+            </a>
+
+            <a href="https://builder.aws.com/content/2zh0tBrNq4sjzGuiG3HFO7RPiTr/seminario-con-aadeca-iot-core-nodered-y-eventos-criticos-en-aws-charla-tecnica" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BUILDER</span> <span>ES</span></div>
+              <h3 data-i18n="intel.post5.title">Seminario con AADECA — IoT Core, Node-RED y eventos críticos en AWS</h3>
+              <p data-i18n="intel.post5.body">Charla técnica presentada en el seminario de AADECA sobre AWS IoT Core, integración con Node-RED y manejo de eventos críticos.</p>
+              <span class="card-link">LEER →</span>
+            </a>
+
+            <a href="https://builder.aws.com/content/2zgyWoyn0pn7RF9kqrsmz4cuLf6/hablando-de-mqtt-y-aws-iot-core-en-el-podcast-oficial-de-aws-latam" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BUILDER</span> <span>ES</span></div>
+              <h3 data-i18n="intel.post6.title">Hablando de MQTT y AWS IoT Core en el podcast oficial de AWS LATAM</h3>
+              <p data-i18n="intel.post6.body">Participación en el podcast oficial de AWS LATAM explicando MQTT y AWS IoT Core para la comunidad hispanohablante.</p>
+              <span class="card-link">LEER →</span>
+            </a>
+
+            <a href="https://builder.aws.com/content/2zgxtfrGm6Ls3p8imnw3LJ5Wdag/mi-experiencia-revisor-tecnico-en-blogs-en-aws-en-espanol" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BUILDER</span> <span>ES</span></div>
+              <h3 data-i18n="intel.post7.title">Mi experiencia como revisor técnico en blogs de AWS en español</h3>
+              <p data-i18n="intel.post7.body">Cómo fue el proceso de revisión técnica de contenido oficial de AWS en español y qué aprendizajes dejó.</p>
+              <span class="card-link">LEER →</span>
+            </a>
+
+            <a href="https://builder.aws.com/content/2zg0yZuu4M11cpAk5xvtjPwNBvx/mi-granito-de-arena-en-un-workshop-oficial-de-aws-iot-lorawan" target="_blank" rel="noopener" class="card">
+              <div class="card-tag"><span>AWS BUILDER</span> <span>ES</span></div>
+              <h3 data-i18n="intel.post8.title">Mi granito de arena en un workshop oficial de AWS IoT LoRaWAN</h3>
+              <p data-i18n="intel.post8.body">Contribución al workshop oficial de AWS sobre IoT LoRaWAN y el impacto de participar en contenido educativo oficial.</p>
+              <span class="card-link">LEER →</span>
+            </a>
+
+            <a href="https://aws.amazon.com/blogs/mt/author/simatias/" target="_blank" rel="noopener" class="card card-author">
+              <div class="card-tag"><span>AWS BLOG</span> <span>PROFILE</span></div>
+              <h3 data-i18n="intel.author.title">All posts by Matias "Lechu" Siri</h3>
+              <p data-i18n="intel.author.body">Full author profile on the AWS Cloud Operations Blog.</p>
+              <span class="card-link">VIEW ALL →</span>
+            </a>
           </div>
-          <h3 class="intel-card-title">Scale your workload reviews with the new Review Templates feature in the AWS Well-Architected Tool</h3>
-          <p class="intel-card-body" data-i18n="intel.post1.body">Co-authored with Sean MacDonald. How Review Templates enable teams to standardize and scale Well-Architected reviews across multiple workloads.</p>
-          <span class="intel-link">READ POST →</span>
-        </a>
+        </details>
+      </section>
 
-        <a href="https://aws.amazon.com/blogs/mt/scale-aws-well-architected-framework-reviews-with-the-new-consolidated-report/" target="_blank" rel="noopener" class="intel-card intel-card--featured">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--aws">AWS BLOG</span>
-            <span class="intel-date">APR 2023</span>
-          </div>
-          <h3 class="intel-card-title">Scale AWS Well-Architected Framework Reviews with the new Consolidated Report</h3>
-          <p class="intel-card-body" data-i18n="intel.post2.body">Co-authored with Matthew Bunce. How the Consolidated Report helps organizations prioritize risks and build improvement strategies across multiple workload reviews.</p>
-          <span class="intel-link">READ POST →</span>
-        </a>
-
-        <a href="https://builder.aws.com/content/2zh1i5cVcLAO0hGlY1sypMn3i1G/traduciendo-al-espanol-una-serie-clave-sobre-revisiones-well-architected-y-valio-la-pena" target="_blank" rel="noopener" class="intel-card">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--builder">AWS BUILDER</span>
-            <span class="intel-date">ES</span>
-          </div>
-          <h3 class="intel-card-title" data-i18n="intel.post3.title">Traduciendo al español una serie clave sobre revisiones Well-Architected — ¿y valió la pena?</h3>
-          <p class="intel-card-body" data-i18n="intel.post3.body">Reflexión sobre el proceso de traducir contenido técnico clave de Well-Architected al español para la comunidad LATAM.</p>
-          <span class="intel-link">LEER →</span>
-        </a>
-
-        <a href="https://builder.aws.com/content/2zh1OGjaj7w7ng0l167pZOX7feq/mi-paso-por-cloud-optimization-en-aws-anunciando-una-nueva-funcionalidad" target="_blank" rel="noopener" class="intel-card">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--builder">AWS BUILDER</span>
-            <span class="intel-date">ES</span>
-          </div>
-          <h3 class="intel-card-title" data-i18n="intel.post4.title">Mi paso por Cloud Optimization en AWS — anunciando una nueva funcionalidad</h3>
-          <p class="intel-card-body" data-i18n="intel.post4.body">Experiencia personal en el equipo de Cloud Optimization y el anuncio de una nueva funcionalidad del servicio.</p>
-          <span class="intel-link">LEER →</span>
-        </a>
-
-        <a href="https://builder.aws.com/content/2zh0tBrNq4sjzGuiG3HFO7RPiTr/seminario-con-aadeca-iot-core-nodered-y-eventos-criticos-en-aws-charla-tecnica" target="_blank" rel="noopener" class="intel-card">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--builder">AWS BUILDER</span>
-            <span class="intel-date">ES</span>
-          </div>
-          <h3 class="intel-card-title" data-i18n="intel.post5.title">Seminario con AADECA — IoT Core, Node-RED y eventos críticos en AWS</h3>
-          <p class="intel-card-body" data-i18n="intel.post5.body">Charla técnica presentada en el seminario de AADECA sobre AWS IoT Core, integración con Node-RED y manejo de eventos críticos.</p>
-          <span class="intel-link">LEER →</span>
-        </a>
-
-        <a href="https://builder.aws.com/content/2zgyWoyn0pn7RF9kqrsmz4cuLf6/hablando-de-mqtt-y-aws-iot-core-en-el-podcast-oficial-de-aws-latam" target="_blank" rel="noopener" class="intel-card">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--builder">AWS BUILDER</span>
-            <span class="intel-date">ES</span>
-          </div>
-          <h3 class="intel-card-title" data-i18n="intel.post6.title">Hablando de MQTT y AWS IoT Core en el podcast oficial de AWS LATAM</h3>
-          <p class="intel-card-body" data-i18n="intel.post6.body">Participación en el podcast oficial de AWS LATAM explicando MQTT y AWS IoT Core para la comunidad hispanohablante.</p>
-          <span class="intel-link">LEER →</span>
-        </a>
-
-        <a href="https://builder.aws.com/content/2zgxtfrGm6Ls3p8imnw3LJ5Wdag/mi-experiencia-revisor-tecnico-en-blogs-en-aws-en-espanol" target="_blank" rel="noopener" class="intel-card">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--builder">AWS BUILDER</span>
-            <span class="intel-date">ES</span>
-          </div>
-          <h3 class="intel-card-title" data-i18n="intel.post7.title">Mi experiencia como revisor técnico en blogs de AWS en español</h3>
-          <p class="intel-card-body" data-i18n="intel.post7.body">Cómo fue el proceso de revisión técnica de contenido oficial de AWS en español y qué aprendizajes dejó.</p>
-          <span class="intel-link">LEER →</span>
-        </a>
-
-        <a href="https://builder.aws.com/content/2zg0yZuu4M11cpAk5xvtjPwNBvx/mi-granito-de-arena-en-un-workshop-oficial-de-aws-iot-lorawan" target="_blank" rel="noopener" class="intel-card">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--builder">AWS BUILDER</span>
-            <span class="intel-date">ES</span>
-          </div>
-          <h3 class="intel-card-title" data-i18n="intel.post8.title">Mi granito de arena en un workshop oficial de AWS IoT LoRaWAN</h3>
-          <p class="intel-card-body" data-i18n="intel.post8.body">Contribución al workshop oficial de AWS sobre IoT LoRaWAN y el impacto de participar en contenido educativo oficial.</p>
-          <span class="intel-link">LEER →</span>
-        </a>
-
-        <a href="https://aws.amazon.com/blogs/mt/author/simatias/" target="_blank" rel="noopener" class="intel-card intel-card--author">
-          <div class="intel-card-meta">
-            <span class="intel-badge intel-badge--aws">AWS BLOG</span>
-          </div>
-          <h3 class="intel-card-title" data-i18n="intel.author.title">All posts by Matias "Lechu" Siri</h3>
-          <p class="intel-card-body" data-i18n="intel.author.body">Full author profile on the AWS Cloud Operations Blog.</p>
-          <span class="intel-link">VIEW ALL →</span>
-        </a>
-
-      </div><!-- /intel-grid -->
-      </details>
-    </section>
-
-    <section id="arsenal" class="section">
-      <details open>
-        <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="arsenal.title">CERTIFICATIONS</span></summary>
-
-        <div class="section-sub-header">
-          <span class="section-tag" data-i18n="arsenal.tag">ARSENAL</span>
+      <!-- 3. ARSENAL -->
+      <section id="arsenal" class="section">
+        <details open>
+          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="arsenal.title">CERTIFICATIONS</span></summary>
           <p class="section-sub" data-i18n="arsenal.sub">AWS certified — verify on Credly</p>
-        </div>
 
-      <div class="arsenal-grid">
+          <div class="certs-grid">
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">🔐</span>
+              <span class="cert-level" data-i18n="cert.specialty">SPECIALTY</span>
+              <span class="cert-name">AWS Certified<br>Security</span>
+            </a>
 
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-card cert-card--specialty">
-          <div class="cert-icon">🔐</div>
-          <div class="cert-info">
-            <span class="cert-level" data-i18n="cert.specialty">SPECIALTY</span>
-            <h3 class="cert-name">AWS Certified<br>Security</h3>
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">🏗️</span>
+              <span class="cert-level" data-i18n="cert.pro">PROFESSIONAL</span>
+              <span class="cert-name">AWS Certified<br>Solutions Architect</span>
+            </a>
+
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">⚙️</span>
+              <span class="cert-level" data-i18n="cert.pro">PROFESSIONAL</span>
+              <span class="cert-name">AWS Certified<br>DevOps Engineer</span>
+            </a>
+
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">☁️</span>
+              <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
+              <span class="cert-name">AWS Certified<br>Solutions Architect</span>
+            </a>
+
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">🖥️</span>
+              <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
+              <span class="cert-name">AWS Certified<br>SysOps Administrator</span>
+            </a>
+
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">💻</span>
+              <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
+              <span class="cert-name">AWS Certified<br>Developer</span>
+            </a>
+
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge cert-special">
+              <span class="cert-icon">🏆</span>
+              <span class="cert-level" data-i18n="cert.recognition">AWS RECOGNITION</span>
+              <span class="cert-name">Well-Architected<br>Proficient</span>
+            </a>
           </div>
-          <span class="cert-verify" data-i18n="cert.verify">VERIFY →</span>
-        </a>
 
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-card cert-card--pro">
-          <div class="cert-icon">🏗️</div>
-          <div class="cert-info">
-            <span class="cert-level" data-i18n="cert.pro">PROFESSIONAL</span>
-            <h3 class="cert-name">AWS Certified<br>Solutions Architect</h3>
-          </div>
-          <span class="cert-verify" data-i18n="cert.verify">VERIFY →</span>
-        </a>
+          <p class="certs-note">
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" data-i18n="arsenal.credly">Verify all badges on Credly →</a>
+          </p>
+        </details>
+      </section>
 
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-card cert-card--pro">
-          <div class="cert-icon">⚙️</div>
-          <div class="cert-info">
-            <span class="cert-level" data-i18n="cert.pro">PROFESSIONAL</span>
-            <h3 class="cert-name">AWS Certified<br>DevOps Engineer</h3>
-          </div>
-          <span class="cert-verify" data-i18n="cert.verify">VERIFY →</span>
-        </a>
-
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-card cert-card--assoc">
-          <div class="cert-icon">☁️</div>
-          <div class="cert-info">
-            <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
-            <h3 class="cert-name">AWS Certified<br>Solutions Architect</h3>
-          </div>
-          <span class="cert-verify" data-i18n="cert.verify">VERIFY →</span>
-        </a>
-
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-card cert-card--assoc">
-          <div class="cert-icon">🖥️</div>
-          <div class="cert-info">
-            <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
-            <h3 class="cert-name">AWS Certified<br>SysOps Administrator</h3>
-          </div>
-          <span class="cert-verify" data-i18n="cert.verify">VERIFY →</span>
-        </a>
-
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-card cert-card--assoc">
-          <div class="cert-icon">💻</div>
-          <div class="cert-info">
-            <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
-            <h3 class="cert-name">AWS Certified<br>Developer</h3>
-          </div>
-          <span class="cert-verify" data-i18n="cert.verify">VERIFY →</span>
-        </a>
-
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-card cert-card--special">
-          <div class="cert-icon">🏆</div>
-          <div class="cert-info">
-            <span class="cert-level" data-i18n="cert.recognition">AWS RECOGNITION</span>
-            <h3 class="cert-name">Well-Architected<br>Proficient</h3>
-          </div>
-          <span class="cert-verify" data-i18n="cert.verify">VERIFY →</span>
-        </a>
-
-      </div>
-
-      <p class="arsenal-note">
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" data-i18n="arsenal.credly">Verify all badges on Credly →</a>
-      </p>
-      </details>
-    </section>
-
-    <section id="certguide" class="section">
-      <details open>
-        <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="cg.title">GUÍA DE CERTIFICACIONES</span></summary>
-
-        <div class="section-sub-header">
-          <span class="section-tag" data-i18n="cg.tag">CERT GUIDE</span>
+      <!-- 4. CERT GUIDE -->
+      <section id="certguide" class="section">
+        <details open>
+          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="cg.title">GUÍA DE CERTIFICACIONES</span></summary>
           <p class="section-sub" data-i18n="cg.sub">Personal recommendations · unofficial · use at your own risk</p>
-        </div>
 
-      <!-- Strategy -->
-      <div class="cg-block">
-        <div class="cg-block-header">
-          <span class="cg-num">01</span>
-          <div>
-            <h3 class="cg-block-title" data-i18n="cg.s1.title">LO PRIMERO: la estrategia</h3>
-            <p class="cg-block-lead" data-i18n="cg.s1.lead">"No existe un recurso único que asegure la aprobación. Esta guía es extensa — si querés aprobar, leé TODO."</p>
-          </div>
-        </div>
-        <div class="cg-steps">
-          <div class="cg-step">
-            <span class="cg-step-num">01</span>
-            <div>
-              <h4 class="cg-step-title" data-i18n="cg.step1.title">PRACTICAR</h4>
-              <p class="cg-step-body" data-i18n="cg.step1.body">Hacé exámenes de práctica (tantas veces como puedas) para entrenar la experiencia y detectar áreas de mejora. No pierdas tiempo con dumps.</p>
+          <div class="cg-block">
+            <h3 class="cg-block-title" data-i18n="cg.s1.title">01. LO PRIMERO: la estrategia</h3>
+            <p class="cg-lead" data-i18n="cg.s1.lead">"No existe un recurso único que asegure la aprobación. Esta guía es extensa — si querés aprobar, leé TODO."</p>
+
+            <div class="cg-steps">
+              <div class="cg-step">
+                <div class="cg-step-num">01</div>
+                <div class="cg-step-title" data-i18n="cg.step1.title">PRACTICAR</div>
+                <div class="cg-step-body" data-i18n="cg.step1.body">Hacé exámenes de práctica (tantas veces como puedas) para entrenar la experiencia y detectar áreas de mejora. No pierdas tiempo con dumps.</div>
+              </div>
+
+              <div class="cg-step">
+                <div class="cg-step-num">02</div>
+                <div class="cg-step-title" data-i18n="cg.step2.title">REFORZAR</div>
+                <div class="cg-step-body" data-i18n="cg.step2.body">Enfocate en los puntos de mejora detectados. Usá un recurso diferente al que usaste para el estudio inicial.</div>
+              </div>
+
+              <div class="cg-step">
+                <div class="cg-step-num">03</div>
+                <div class="cg-step-title" data-i18n="cg.step3.title">DESCARTAR</div>
+                <div class="cg-step-body" data-i18n="cg.step3.body">Si un tema no te interesa o es demasiado complicado, estudiá cómo se acopla a otros servicios y descartá lo demás.</div>
+              </div>
+
+              <div class="cg-step">
+                <div class="cg-step-num">04</div>
+                <div class="cg-step-title" data-i18n="cg.step4.title">REPETIR</div>
+                <div class="cg-step-body" data-i18n="cg.step4.body">El training del curso se hace una vez. Luego repetí práctica y refuerzo hasta sentirte cómodo.</div>
+              </div>
             </div>
           </div>
-          <div class="cg-step">
-            <span class="cg-step-num">02</span>
-            <div>
-              <h4 class="cg-step-title" data-i18n="cg.step2.title">REFORZAR</h4>
-              <p class="cg-step-body" data-i18n="cg.step2.body">Enfocate en los puntos de mejora detectados. Usá un recurso diferente al que usaste para el estudio inicial.</p>
+
+          <div class="cg-block">
+            <h3 class="cg-block-title" data-i18n="cg.s2.title">02. TIPS EXTRA</h3>
+            <div class="cg-tips">
+              <div class="cg-tip">
+                <span class="cg-tip-label">ESL PERK</span>
+                <p data-i18n="cg.tip1">30 minutos extras por no hablar inglés nativo. Pedilo al registrarte.</p>
+              </div>
+              <div class="cg-tip">
+                <span class="cg-tip-label">50% OFF</span>
+                <p data-i18n="cg.tip2">Si ya aprobaste uno, tenés descuento para el siguiente examen.</p>
+              </div>
+              <div class="cg-tip">
+                <span class="cg-tip-label">CORPORATIVO</span>
+                <p data-i18n="cg.tip3">Consultá con tu empresa si tienen acceso a e-learning o vouchers.</p>
+              </div>
             </div>
           </div>
-          <div class="cg-step">
-            <span class="cg-step-num">03</span>
-            <div>
-              <h4 class="cg-step-title" data-i18n="cg.step3.title">DESCARTAR</h4>
-              <p class="cg-step-body" data-i18n="cg.step3.body">Si un tema no te interesa o es demasiado complicado, estudiá cómo se acopla a otros servicios y descartá lo demás.</p>
+
+          <div class="cg-block">
+            <h3 class="cg-block-title" data-i18n="cg.s3.title">03. RECURSOS RECOMENDADOS</h3>
+            <div class="cg-table-wrap">
+              <table class="cg-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="cg.th.type">TIPO</th>
+                    <th data-i18n="cg.th.name">NOMBRE</th>
+                    <th data-i18n="cg.th.link">LINK</th>
+                    <th data-i18n="cg.th.rate">RATING</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-i18n="cg.training">Training</td>
+                    <td>Stephane Maarek</td>
+                    <td><a href="https://courses.datacumulus.com" target="_blank" rel="noopener">courses.datacumulus.com</a></td>
+                    <td>🥷🥷🥷🥷🥷</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="cg.practice">Practice</td>
+                    <td>Tutorials Dojo</td>
+                    <td><a href="https://portal.tutorialsdojo.com/shop/" target="_blank" rel="noopener">tutorialsdojo.com</a></td>
+                    <td>🥷🥷🥷🥷🥷</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="cg.training">Training</td>
+                    <td>Cloud Academy</td>
+                    <td><a href="https://cloudacademy.com/" target="_blank" rel="noopener">cloudacademy.com</a></td>
+                    <td>🥷🥷🥷🥷</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="cg.practice">Practice</td>
+                    <td>Whizlabs</td>
+                    <td><a href="https://www.whizlabs.com/" target="_blank" rel="noopener">whizlabs.com</a></td>
+                    <td>🥷🥷🥷</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="cg.official">Official</td>
+                    <td>AWS Training</td>
+                    <td><a href="https://www.aws.training/" target="_blank" rel="noopener">aws.training</a></td>
+                    <td>¯\_(ツ)_/¯</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
-          <div class="cg-step">
-            <span class="cg-step-num">04</span>
-            <div>
-              <h4 class="cg-step-title" data-i18n="cg.step4.title">REPETIR</h4>
-              <p class="cg-step-body" data-i18n="cg.step4.body">El training del curso se hace una vez. Luego repetí práctica y refuerzo hasta sentirte cómodo.</p>
-            </div>
-          </div>
-        </div>
-      </div>
+        </details>
+      </section>
 
-      <!-- Tips -->
-      <div class="cg-block">
-        <div class="cg-block-header">
-          <span class="cg-num">02</span>
-          <div>
-            <h3 class="cg-block-title" data-i18n="cg.s2.title">TIPS EXTRA</h3>
-          </div>
-        </div>
-        <div class="cg-tips">
-          <div class="cg-tip">
-            <span class="cg-tip-label">ESL PERK</span>
-            <p data-i18n="cg.tip1">30 minutos extras por no hablar inglés nativo. Pedilo al registrarte.</p>
-          </div>
-          <div class="cg-tip">
-            <span class="cg-tip-label">50% OFF</span>
-            <p data-i18n="cg.tip2">Si ya aprobaste uno, tenés descuento para el siguiente examen.</p>
-          </div>
-          <div class="cg-tip">
-            <span class="cg-tip-label">CORPORATIVO</span>
-            <p data-i18n="cg.tip3">Consultá con tu empresa si tienen acceso a e-learning o vouchers.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Resources table -->
-      <div class="cg-block">
-        <div class="cg-block-header">
-          <span class="cg-num">03</span>
-          <div>
-            <h3 class="cg-block-title" data-i18n="cg.s3.title">RECURSOS RECOMENDADOS</h3>
-          </div>
-        </div>
-        <div class="cg-table-wrap">
-          <table class="cg-table">
-            <thead>
-              <tr>
-                <th data-i18n="cg.th.type">TIPO</th>
-                <th data-i18n="cg.th.name">NOMBRE</th>
-                <th data-i18n="cg.th.link">LINK</th>
-                <th data-i18n="cg.th.rate">RATING</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td data-i18n="cg.training">Training</td>
-                <td>Stephane Maarek</td>
-                <td><a href="https://courses.datacumulus.com" target="_blank" rel="noopener">courses.datacumulus.com</a></td>
-                <td class="cg-rate">🥷🥷🥷🥷🥷</td>
-              </tr>
-              <tr>
-                <td data-i18n="cg.practice">Practice</td>
-                <td>Tutorials Dojo</td>
-                <td><a href="https://portal.tutorialsdojo.com/shop/" target="_blank" rel="noopener">tutorialsdojo.com</a></td>
-                <td class="cg-rate">🥷🥷🥷🥷🥷</td>
-              </tr>
-              <tr>
-                <td data-i18n="cg.training">Training</td>
-                <td>Cloud Academy</td>
-                <td><a href="https://cloudacademy.com/" target="_blank" rel="noopener">cloudacademy.com</a></td>
-                <td class="cg-rate">🥷🥷🥷🥷</td>
-              </tr>
-              <tr>
-                <td data-i18n="cg.practice">Practice</td>
-                <td>Whizlabs</td>
-                <td><a href="https://www.whizlabs.com/" target="_blank" rel="noopener">whizlabs.com</a></td>
-                <td class="cg-rate">🥷🥷🥷</td>
-              </tr>
-              <tr>
-                <td data-i18n="cg.official">Official</td>
-                <td>AWS Training</td>
-                <td><a href="https://www.aws.training/" target="_blank" rel="noopener">aws.training</a></td>
-                <td class="cg-rate">¯\_(ツ)_/¯</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div><!-- /cg last block -->
-
-      </details>
-    </section>
-
-    <section id="comms" class="section">
-      <details open>
-        <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="comms.title">ESTABLISH CONTACT</span></summary>
-
-        <div class="section-sub-header">
-          <span class="section-tag" data-i18n="comms.tag">FIELD COMMS</span>
+      <!-- 5. FIELD COMMS -->
+      <section id="comms" class="section">
+        <details open>
+          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="comms.title">ESTABLISH CONTACT</span></summary>
           <p class="section-sub" data-i18n="comms.sub">Links, profiles &amp; resources</p>
-        </div>
 
-      <div class="comms-grid">
+          <div class="links-grid">
+            <a href="https://www.linkedin.com/in/lechu/" target="_blank" rel="noopener" class="link-card">
+              <span class="link-icon">in</span>
+              <span class="link-label">LinkedIn</span>
+              <span class="link-url">linkedin.com/in/lechu</span>
+            </a>
 
-        <a href="https://www.linkedin.com/in/lechu/" target="_blank" rel="noopener" class="comms-card">
-          <span class="comms-icon">in</span>
-          <span class="comms-label">LinkedIn</span>
-          <span class="comms-url">linkedin.com/in/lechu</span>
-        </a>
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="link-card">
+              <span class="link-icon">🎖</span>
+              <span class="link-label">Credly</span>
+              <span class="link-url">credly.com/users/Lechu</span>
+            </a>
 
-        <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="comms-card">
-          <span class="comms-icon">🎖</span>
-          <span class="comms-label">Credly</span>
-          <span class="comms-url">credly.com/users/Lechu</span>
-        </a>
+            <a href="https://aws.amazon.com/blogs/mt/author/simatias/" target="_blank" rel="noopener" class="link-card">
+              <span class="link-icon">✍</span>
+              <span class="link-label">AWS Blog</span>
+              <span class="link-url">aws.amazon.com/blogs/mt/author/simatias</span>
+            </a>
 
-        <a href="https://aws.amazon.com/blogs/mt/author/simatias/" target="_blank" rel="noopener" class="comms-card">
-          <span class="comms-icon">✍</span>
-          <span class="comms-label">AWS Blog</span>
-          <span class="comms-url">aws.amazon.com/blogs/mt/author/simatias</span>
-        </a>
+            <a href="https://builder.aws.com/community/@lechu?tab=articles" target="_blank" rel="noopener" class="link-card">
+              <span class="link-icon">🔨</span>
+              <span class="link-label">AWS Builder</span>
+              <span class="link-url">builder.aws.com/community/@lechu</span>
+            </a>
 
-        <a href="https://builder.aws.com/community/@lechu?tab=articles" target="_blank" rel="noopener" class="comms-card">
-          <span class="comms-icon">🔨</span>
-          <span class="comms-label">AWS Builder</span>
-          <span class="comms-url">builder.aws.com/community/@lechu</span>
-        </a>
+            <a href="https://github.com/Lechu77" target="_blank" rel="noopener" class="link-card">
+              <span class="link-icon">&lt;/&gt;</span>
+              <span class="link-label">GitHub</span>
+              <span class="link-url">github.com/Lechu77</span>
+            </a>
 
-        <a href="https://github.com/Lechu77" target="_blank" rel="noopener" class="comms-card">
-          <span class="comms-icon">&lt;/&gt;</span>
-          <span class="comms-label">GitHub</span>
-          <span class="comms-url">github.com/Lechu77</span>
-        </a>
+            <a href="https://lechu.dev" target="_blank" rel="noopener" class="link-card">
+              <span class="link-icon">🌐</span>
+              <span class="link-label">lechu.dev</span>
+              <span class="link-url">Full career profile</span>
+            </a>
+          </div>
+        </details>
+      </section>
 
-        <a href="https://lechu.dev" target="_blank" rel="noopener" class="comms-card">
-          <span class="comms-icon">🌐</span>
-          <span class="comms-label">lechu.dev</span>
-          <span class="comms-url">Full career profile</span>
-        </a>
+    </main>
 
-      </div>
-      </details>
-    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>
+        Matías <span class="hl">"Lechu"</span> Siri &mdash;
+        <span data-i18n="footer.tag">SysAdmin4ever · Cloud Ninja · AWS 2018–2024</span>
+      </p>
+      <p data-i18n="footer.current">Lead Cybersecurity Architect @ Siemens</p>
+      <p class="footer-sub" data-i18n="footer.prev">Previously: Sr. Cloud Optimization Specialist SA @ Amazon Web Services (2018–2024)</p>
+      <p class="footer-sub">© <span id="year"></span> lechu.ninja · <span data-i18n="footer.disclaimer">opinions my own</span></p>
+    </footer>
 
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-
-      <div class="footer-brand">
-        <img src="assets/images/tux-transp-96x112.png" alt="SysAdmin4ever" class="footer-tux">
-        <div>
-          <p class="footer-name">Matías <span class="hl">"Lechu"</span> Siri</p>
-          <p class="footer-tag" data-i18n="footer.tag">SysAdmin4ever · Cloud Ninja · AWS 2018–2024</p>
-        </div>
-      </div>
-
-      <div class="footer-meta">
-        <p data-i18n="footer.current">Lead Cybersecurity Architect @ Siemens</p>
-        <p class="footer-sub" data-i18n="footer.prev">Previously: Sr. Cloud Optimization Specialist SA @ Amazon Web Services (2018–2024)</p>
-        <p class="footer-copy">© <span id="year"></span> lechu.ninja · <span data-i18n="footer.disclaimer">opinions my own</span></p>
-      </div>
-
-      <a href="#" class="footer-top" aria-label="Back to top">▲</a>
-
-    </div>
-  </footer>
+  </div>
 
   <script src="assets/theme/js/ninja.js"></script>
 </body>
