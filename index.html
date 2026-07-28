@@ -1,24 +1,81 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>lechu.ninja · Cloud Ninja @ AWS</title>
+  <meta name="theme-color" content="#050a0e" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f0e8" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+
+  <title>lechu.ninja · Matías "Lechu" Siri — 7 years at AWS</title>
+  <meta name="description" content="Matías 'Lechu' Siri — 7 years at AWS (2018–2024) across three senior roles: Sr. Technical Account Manager, Sr. Partner Solutions Architect and Sr. Cloud Optimization Specialist SA. LATAM &amp; EMEA.">
+  <meta name="author" content="Matías Siri">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+
+  <link rel="canonical" href="https://lechu.ninja/">
   <link rel="shortcut icon" href="assets/images/aws-ninja-150x150.png" type="image/x-icon">
-  <meta name="description" content="Matías 'Lechu' Siri — Sr. Cloud Optimization Specialist SA @ AWS (2018–2024). Cloud Ninja. LATAM & EMEA.">
-  <link rel="stylesheet" href="assets/theme/css/ninja-style.css?v=1.1">
+  <link rel="apple-touch-icon" href="assets/images/aws-ninja-150x150.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="lechu.ninja">
+  <meta property="og:title" content="lechu.ninja · Cloud Ninja @ AWS">
+  <meta property="og:description" content="7 years at AWS across three senior roles — TAM, Partner SA, and Cloud Optimization Specialist SA. Retro/neon terminal résumé.">
+  <meta property="og:url" content="https://lechu.ninja/">
+  <meta property="og:image" content="https://lechu.ninja/assets/images/aws-ninja-150x150.png">
+  <meta property="profile:first_name" content="Matías">
+  <meta property="profile:last_name" content="Siri">
+  <meta property="profile:username" content="lechu">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="lechu.ninja · Cloud Ninja @ AWS">
+  <meta name="twitter:description" content="7 years at AWS across three senior roles.">
+  <meta name="twitter:image" content="https://lechu.ninja/assets/images/aws-ninja-150x150.png">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://aws.amazon.com" crossorigin>
+  <link rel="preconnect" href="https://builder.aws.com" crossorigin>
+
+  <link rel="stylesheet" href="assets/theme/css/ninja-style.css?v=1.2">
+
+  <!-- JSON-LD: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matías Siri",
+    "alternateName": "Lechu",
+    "url": "https://lechu.ninja/",
+    "image": "https://lechu.ninja/assets/images/aws-ninja-150x150.png",
+    "jobTitle": "Lead Cybersecurity Architect",
+    "worksFor": { "@type": "Organization", "name": "Siemens" },
+    "alumniOf": { "@type": "Organization", "name": "Amazon Web Services (AWS)" },
+    "sameAs": [
+      "https://www.linkedin.com/in/lechu/",
+      "https://www.credly.com/users/Lechu",
+      "https://github.com/Lechu77",
+      "https://aws.amazon.com/blogs/mt/author/simatias/",
+      "https://builder.aws.com/community/@lechu",
+      "https://lechu.dev"
+    ],
+    "knowsAbout": ["AWS Well-Architected Framework","Cloud Optimization","Threat Detection & Incident Response","Partner Solutions Architecture","Enterprise Support"]
+  }
+  </script>
 </head>
 <body>
-  <div class="scanlines"></div>
-  <div class="crt-flicker"></div>
-  <div id="crt-overlay"></div>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="crt-flicker" aria-hidden="true"></div>
+  <div id="crt-overlay" aria-hidden="true"></div>
 
   <div class="container">
 
     <!-- HERO -->
     <header class="hero">
       <div class="ninja-hero-badge">
-        <img src="assets/images/aws-ninja-150x150.png" alt="AWS Cloud Ninja" class="ninja-hero-img">
+        <img src="assets/images/aws-ninja-150x150.png" alt="AWS Cloud Ninja badge" width="150" height="150" class="ninja-hero-img" loading="eager" decoding="async">
       </div>
       <div class="hero-text">
         <h1 class="glitch" data-text="LECHU.NINJA" aria-label="LECHU.NINJA">LECHU.NINJA</h1>
@@ -29,8 +86,8 @@
         <p class="tenure blink-slow">[ 2018 &mdash; 2024 · <span data-i18n="hero.geo">BUENOS AIRES &amp; MADRID</span> ]</p>
       </div>
 
-      <!-- Stats counter panel — split flap -->
-      <div class="hero-stats-panel" role="list">
+      <!-- Stats counter panel — split flap (single-digit) -->
+      <div class="hero-stats-panel" role="list" aria-label="Career stats">
         <div class="stat-item" role="listitem">
           <div class="stat-flap">
             <div class="flap" data-target="7">
@@ -38,29 +95,29 @@
               <div class="flap-half bottom"><span>0</span></div>
             </div>
           </div>
-          <span class="stat-label" data-i18n="hero.stat.years">AÑOS</span>
+          <span class="stat-label" data-i18n="hero.stat.years">YEARS</span>
         </div>
-        <span class="stat-sep">//</span>
+        <span class="stat-sep" aria-hidden="true">//</span>
         <div class="stat-item" role="listitem">
           <div class="stat-flap">
-            <div class="flap" data-target="5">
+            <div class="flap" data-target="3">
               <div class="flap-half top"><span>0</span></div>
               <div class="flap-half bottom"><span>0</span></div>
             </div>
           </div>
           <span class="stat-label" data-i18n="hero.stat.roles">ROLES</span>
         </div>
-        <span class="stat-sep">//</span>
+        <span class="stat-sep" aria-hidden="true">//</span>
         <div class="stat-item" role="listitem">
           <div class="stat-flap">
-            <div class="flap" data-target="7">
+            <div class="flap" data-target="8">
               <div class="flap-half top"><span>0</span></div>
               <div class="flap-half bottom"><span>0</span></div>
             </div>
           </div>
           <span class="stat-label" data-i18n="hero.stat.certs">CERTS</span>
         </div>
-        <span class="stat-sep">//</span>
+        <span class="stat-sep" aria-hidden="true">//</span>
         <div class="stat-item" role="listitem">
           <div class="stat-flap">
             <div class="flap" data-target="2">
@@ -68,35 +125,38 @@
               <div class="flap-half bottom"><span>0</span></div>
             </div>
           </div>
-          <span class="stat-label" data-i18n="hero.stat.regions">REGIONES</span>
+          <span class="stat-label" data-i18n="hero.stat.regions">REGIONS</span>
         </div>
       </div>
 
-      <!-- Hero nav -->
-      <nav class="hero-nav">
+      <!-- Section nav -->
+      <nav class="hero-nav" aria-label="Sections">
         <a href="#ops" class="nav-btn" data-i18n="nav.ops">FIELD OPS</a>
         <a href="#intel" class="nav-btn" data-i18n="nav.intel">INTEL</a>
         <a href="#arsenal" class="nav-btn" data-i18n="nav.arsenal">ARSENAL</a>
-        <a href="#certguide" class="nav-btn" data-i18n="nav.certguide">CERT GUIDE</a>
         <a href="#comms" class="nav-btn" data-i18n="nav.comms">COMMS</a>
-        <button id="font-inc" class="nav-btn" aria-label="Increase font size">A+</button>
-        <button id="font-dec" class="nav-btn" aria-label="Decrease font size">A−</button>
-        <button id="lang-toggle" class="nav-btn lang-btn" aria-label="Toggle language">🌐 EN</button>
-        <button id="theme-toggle" class="nav-btn theme-btn" aria-label="Toggle theme">◐ LIGHT</button>
       </nav>
+
+      <!-- Utilities (separated from section nav) -->
+      <div class="hero-utils" role="toolbar" aria-label="Display options">
+        <button id="font-dec" class="nav-btn util-btn" aria-label="Decrease font size" title="Decrease font size">A−</button>
+        <button id="font-inc" class="nav-btn util-btn" aria-label="Increase font size" title="Increase font size">A+</button>
+        <button id="lang-toggle" class="nav-btn util-btn lang-btn" aria-label="Toggle language" aria-pressed="false">🌐 ES</button>
+        <button id="theme-toggle" class="nav-btn util-btn theme-btn" aria-label="Toggle theme" aria-pressed="true">◐ LIGHT</button>
+      </div>
     </header>
 
     <!-- MAIN CONTENT -->
     <main id="main-content">
 
       <!-- 1. FIELD OPS -->
-      <section id="ops" class="section">
-        <details open>
-          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="ops.title">AWS MISSION LOG</span></summary>
-          <p class="section-sub" data-i18n="ops.sub">7 años · 5 roles · LATAM &amp; EMEA</p>
+      <section id="ops" class="section" aria-labelledby="ops-title">
+        <details>
+          <summary class="section-title" id="ops-title"><span class="prompt">&gt;</span> <span data-i18n="ops.title">AWS MISSION LOG</span></summary>
+          <p class="section-sub" data-i18n="ops.sub">7 years · 3 senior roles · LATAM &amp; EMEA</p>
           <div class="timeline">
 
-            <div class="timeline-item">
+            <div class="timeline-item cat-support">
               <div class="timeline-tag" data-i18n="ops.role1.tag">ROLE 01 · ENTERPRISE</div>
               <div class="timeline-year">2018 – 2019 · <span class="location">📍 Buenos Aires</span></div>
               <div class="timeline-content">
@@ -111,62 +171,33 @@
               </div>
             </div>
 
-            <div class="timeline-item">
+            <div class="timeline-item cat-partners">
               <div class="timeline-tag" data-i18n="ops.role2.tag">ROLE 02 · PARTNERS</div>
-              <div class="timeline-year">2019 – 2021 · <span class="location">📍 Buenos Aires</span></div>
+              <div class="timeline-year">2019 – 2022 · <span class="location">📍 Buenos Aires</span></div>
               <div class="timeline-content">
-                <h3>Sr. Solutions Architect — Partner Organization</h3>
-                <p data-i18n="ops.role2.body">Enabled AWS partners across LATAM to design and deliver cloud solutions. Focused on Well-Architected best practices, security, and cloud transformation for the partner ecosystem.</p>
+                <h3>Sr. Partner Solutions Architect</h3>
+                <p data-i18n="ops.role2.body">Enabled AWS partners across LATAM to design and deliver cloud solutions. Deep focus on the Well-Architected Framework — conducting workload reviews across the six pillars — plus security best practices and cloud transformation for the partner ecosystem.</p>
                 <div class="tl-tags">
                   <span class="tl-skill">Partner Enablement</span>
                   <span class="tl-skill">Well-Architected</span>
+                  <span class="tl-skill">6 Pillars</span>
                   <span class="tl-skill">Cloud Architecture</span>
                   <span class="tl-skill">LATAM</span>
                 </div>
               </div>
             </div>
 
-            <div class="timeline-item">
-              <div class="timeline-tag" data-i18n="ops.role3.tag">ROLE 03 · SPECIALIST</div>
-              <div class="timeline-year">2021 – 2022 · <span class="location">📍 Buenos Aires</span></div>
-              <div class="timeline-content">
-                <h3>Sr. Well-Architected Specialist SA</h3>
-                <p data-i18n="ops.role3.body">Specialized in the AWS Well-Architected Framework. Conducted workload reviews across the six pillars — Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, and Sustainability.</p>
-                <div class="tl-tags">
-                  <span class="tl-skill">6 Pillars</span>
-                  <span class="tl-skill">Workload Reviews</span>
-                  <span class="tl-skill">Risk Assessment</span>
-                  <span class="tl-skill">LATAM</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item highlight">
-              <div class="timeline-tag" data-i18n="ops.role4.tag">ROLE 04 · SECURITY · AoD</div>
-              <div class="timeline-year">2021 – 2024 · <span class="location">📍 Madrid &amp; Buenos Aires</span></div>
-              <div class="timeline-content">
-                <h3>Sr. Area of Depth Expert — Cybersecurity (TDIR)</h3>
-                <p data-i18n="ops.role4.body">Subject matter expert in Threat Detection &amp; Incident Response. Advised customers and partners on AWS security services, threat modeling, and incident response architectures using GuardDuty, Security Hub, Detective, and more.</p>
-                <div class="tl-tags">
-                  <span class="tl-skill">GuardDuty</span>
-                  <span class="tl-skill">Security Hub</span>
-                  <span class="tl-skill">Detective</span>
-                  <span class="tl-skill">TDIR</span>
-                  <span class="tl-skill">LATAM + EMEA</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item highlight">
-              <div class="timeline-tag" data-i18n="ops.role5.tag">ROLE 05 · OPTIMIZATION · FINAL</div>
+            <div class="timeline-item cat-specialist highlight">
+              <div class="timeline-tag" data-i18n="ops.role3.tag">ROLE 03 · OPTIMIZATION · FINAL</div>
               <div class="timeline-year">2022 – 2024 · <span class="location">📍 Madrid</span></div>
               <div class="timeline-content">
                 <h3>Sr. Cloud Optimization Specialist SA</h3>
-                <p data-i18n="ops.role5.body">Led cloud optimization engagements across EMEA, helping customers reduce costs, improve efficiency, and align workloads with the AWS Well-Architected Framework at scale.</p>
+                <p data-i18n="ops.role3.body">Led cloud optimization engagements across EMEA — reducing costs, improving efficiency and aligning workloads with the AWS Well-Architected Framework at scale. Also served as Area-of-Depth expert on Threat Detection &amp; Incident Response (GuardDuty, Security Hub, Detective).</p>
                 <div class="tl-tags">
                   <span class="tl-skill">Cost Optimization</span>
                   <span class="tl-skill">FinOps</span>
                   <span class="tl-skill">Well-Architected</span>
+                  <span class="tl-skill">TDIR / AoD</span>
                   <span class="tl-skill">EMEA</span>
                 </div>
               </div>
@@ -177,9 +208,9 @@
       </section>
 
       <!-- 2. INTEL -->
-      <section id="intel" class="section">
-        <details open>
-          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="intel.title">DISPATCHES FROM THE FIELD</span></summary>
+      <section id="intel" class="section" aria-labelledby="intel-title">
+        <details>
+          <summary class="section-title" id="intel-title"><span class="prompt">&gt;</span> <span data-i18n="intel.title">DISPATCHES FROM THE FIELD</span></summary>
           <p class="section-sub" data-i18n="intel.sub">AWS blog posts, articles &amp; community content</p>
 
           <div class="cards">
@@ -250,204 +281,94 @@
       </section>
 
       <!-- 3. ARSENAL -->
-      <section id="arsenal" class="section">
-        <details open>
-          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="arsenal.title">CERTIFICATIONS</span></summary>
+      <section id="arsenal" class="section" aria-labelledby="arsenal-title">
+        <details>
+          <summary class="section-title" id="arsenal-title"><span class="prompt">&gt;</span> <span data-i18n="arsenal.title">CERTIFICATIONS</span></summary>
           <p class="section-sub" data-i18n="arsenal.sub">AWS certified — verify on Credly</p>
 
           <div class="certs-grid">
             <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
               <span class="cert-icon">🔐</span>
+              <span class="cert-name">Security Specialty</span>
               <span class="cert-level" data-i18n="cert.specialty">SPECIALTY</span>
-              <span class="cert-name">AWS Certified<br>Security</span>
             </a>
-
             <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
-              <span class="cert-icon">🏗️</span>
+              <span class="cert-icon">🏗</span>
+              <span class="cert-name">Solutions Architect Professional</span>
               <span class="cert-level" data-i18n="cert.pro">PROFESSIONAL</span>
-              <span class="cert-name">AWS Certified<br>Solutions Architect</span>
             </a>
-
             <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
-              <span class="cert-icon">⚙️</span>
+              <span class="cert-icon">⚙</span>
+              <span class="cert-name">DevOps Engineer Professional</span>
               <span class="cert-level" data-i18n="cert.pro">PROFESSIONAL</span>
-              <span class="cert-name">AWS Certified<br>DevOps Engineer</span>
             </a>
-
             <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
-              <span class="cert-icon">☁️</span>
+              <span class="cert-icon">🏛</span>
+              <span class="cert-name">Solutions Architect Associate</span>
               <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
-              <span class="cert-name">AWS Certified<br>Solutions Architect</span>
             </a>
-
-            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
-              <span class="cert-icon">🖥️</span>
-              <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
-              <span class="cert-name">AWS Certified<br>SysOps Administrator</span>
-            </a>
-
             <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
               <span class="cert-icon">💻</span>
+              <span class="cert-name">Developer Associate</span>
               <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
-              <span class="cert-name">AWS Certified<br>Developer</span>
             </a>
-
-            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge cert-special">
-              <span class="cert-icon">🏆</span>
-              <span class="cert-level" data-i18n="cert.recognition">AWS RECOGNITION</span>
-              <span class="cert-name">Well-Architected<br>Proficient</span>
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">🔧</span>
+              <span class="cert-name">SysOps Administrator Associate</span>
+              <span class="cert-level" data-i18n="cert.assoc">ASSOCIATE</span>
+            </a>
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">☁</span>
+              <span class="cert-name">Cloud Practitioner</span>
+              <span class="cert-level">FOUNDATIONAL</span>
+            </a>
+            <a href="https://www.credly.com/badges/d262c761-ef62-40f6-a5d2-3ccb9a909dc4" target="_blank" rel="noopener" class="cert-badge">
+              <span class="cert-icon">📐</span>
+              <span class="cert-name">Well-Architected Proficient</span>
+              <span class="cert-level">PROFICIENCY</span>
             </a>
           </div>
 
-          <p class="certs-note">
-            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" data-i18n="arsenal.credly">Verify all badges on Credly →</a>
+          <p style="margin-top:1.5rem;text-align:center">
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="card-link" data-i18n="arsenal.credly">Verify all badges on Credly →</a>
           </p>
         </details>
       </section>
 
-      <!-- 4. CERT GUIDE -->
-      <section id="certguide" class="section">
-        <details open>
-          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="cg.title">GUÍA DE CERTIFICACIONES</span></summary>
-          <p class="section-sub" data-i18n="cg.sub">Personal recommendations · unofficial · use at your own risk</p>
-
-          <div class="cg-block">
-            <h3 class="cg-block-title" data-i18n="cg.s1.title">01. LO PRIMERO: la estrategia</h3>
-            <p class="cg-lead" data-i18n="cg.s1.lead">"No existe un recurso único que asegure la aprobación. Esta guía es extensa — si querés aprobar, leé TODO."</p>
-
-            <div class="cg-steps">
-              <div class="cg-step">
-                <div class="cg-step-num">01</div>
-                <div class="cg-step-title" data-i18n="cg.step1.title">PRACTICAR</div>
-                <div class="cg-step-body" data-i18n="cg.step1.body">Hacé exámenes de práctica (tantas veces como puedas) para entrenar la experiencia y detectar áreas de mejora. No pierdas tiempo con dumps.</div>
-              </div>
-
-              <div class="cg-step">
-                <div class="cg-step-num">02</div>
-                <div class="cg-step-title" data-i18n="cg.step2.title">REFORZAR</div>
-                <div class="cg-step-body" data-i18n="cg.step2.body">Enfocate en los puntos de mejora detectados. Usá un recurso diferente al que usaste para el estudio inicial.</div>
-              </div>
-
-              <div class="cg-step">
-                <div class="cg-step-num">03</div>
-                <div class="cg-step-title" data-i18n="cg.step3.title">DESCARTAR</div>
-                <div class="cg-step-body" data-i18n="cg.step3.body">Si un tema no te interesa o es demasiado complicado, estudiá cómo se acopla a otros servicios y descartá lo demás.</div>
-              </div>
-
-              <div class="cg-step">
-                <div class="cg-step-num">04</div>
-                <div class="cg-step-title" data-i18n="cg.step4.title">REPETIR</div>
-                <div class="cg-step-body" data-i18n="cg.step4.body">El training del curso se hace una vez. Luego repetí práctica y refuerzo hasta sentirte cómodo.</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="cg-block">
-            <h3 class="cg-block-title" data-i18n="cg.s2.title">02. TIPS EXTRA</h3>
-            <div class="cg-tips">
-              <div class="cg-tip">
-                <span class="cg-tip-label">ESL PERK</span>
-                <p data-i18n="cg.tip1">30 minutos extras por no hablar inglés nativo. Pedilo al registrarte.</p>
-              </div>
-              <div class="cg-tip">
-                <span class="cg-tip-label">50% OFF</span>
-                <p data-i18n="cg.tip2">Si ya aprobaste uno, tenés descuento para el siguiente examen.</p>
-              </div>
-              <div class="cg-tip">
-                <span class="cg-tip-label">CORPORATIVO</span>
-                <p data-i18n="cg.tip3">Consultá con tu empresa si tienen acceso a e-learning o vouchers.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="cg-block">
-            <h3 class="cg-block-title" data-i18n="cg.s3.title">03. RECURSOS RECOMENDADOS</h3>
-            <div class="cg-table-wrap">
-              <table class="cg-table">
-                <thead>
-                  <tr>
-                    <th data-i18n="cg.th.type">TIPO</th>
-                    <th data-i18n="cg.th.name">NOMBRE</th>
-                    <th data-i18n="cg.th.link">LINK</th>
-                    <th data-i18n="cg.th.rate">RATING</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td data-i18n="cg.training">Training</td>
-                    <td>Stephane Maarek</td>
-                    <td><a href="https://courses.datacumulus.com" target="_blank" rel="noopener">courses.datacumulus.com</a></td>
-                    <td>🥷🥷🥷🥷🥷</td>
-                  </tr>
-                  <tr>
-                    <td data-i18n="cg.practice">Practice</td>
-                    <td>Tutorials Dojo</td>
-                    <td><a href="https://portal.tutorialsdojo.com/shop/" target="_blank" rel="noopener">tutorialsdojo.com</a></td>
-                    <td>🥷🥷🥷🥷🥷</td>
-                  </tr>
-                  <tr>
-                    <td data-i18n="cg.training">Training</td>
-                    <td>Cloud Academy</td>
-                    <td><a href="https://cloudacademy.com/" target="_blank" rel="noopener">cloudacademy.com</a></td>
-                    <td>🥷🥷🥷🥷</td>
-                  </tr>
-                  <tr>
-                    <td data-i18n="cg.practice">Practice</td>
-                    <td>Whizlabs</td>
-                    <td><a href="https://www.whizlabs.com/" target="_blank" rel="noopener">whizlabs.com</a></td>
-                    <td>🥷🥷🥷</td>
-                  </tr>
-                  <tr>
-                    <td data-i18n="cg.official">Official</td>
-                    <td>AWS Training</td>
-                    <td><a href="https://www.aws.training/" target="_blank" rel="noopener">aws.training</a></td>
-                    <td>¯\_(ツ)_/¯</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </details>
-      </section>
 
       <!-- 5. FIELD COMMS -->
-      <section id="comms" class="section">
-        <details open>
-          <summary class="section-title"><span class="prompt">&gt;</span> <span data-i18n="comms.title">ESTABLISH CONTACT</span></summary>
+      <section id="comms" class="section" aria-labelledby="comms-title">
+        <details open data-always-open="true">
+          <summary class="section-title" id="comms-title"><span class="prompt">&gt;</span> <span data-i18n="comms.title">ESTABLISH CONTACT</span></summary>
           <p class="section-sub" data-i18n="comms.sub">Links, profiles &amp; resources</p>
 
           <div class="links-grid">
-            <a href="https://www.linkedin.com/in/lechu/" target="_blank" rel="noopener" class="link-card">
+            <a href="https://www.linkedin.com/in/lechu/" target="_blank" rel="noopener me" class="link-card">
               <span class="link-icon">in</span>
               <span class="link-label">LinkedIn</span>
               <span class="link-url">linkedin.com/in/lechu</span>
             </a>
-
-            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener" class="link-card">
+            <a href="https://www.credly.com/users/Lechu" target="_blank" rel="noopener me" class="link-card">
               <span class="link-icon">🎖</span>
               <span class="link-label">Credly</span>
               <span class="link-url">credly.com/users/Lechu</span>
             </a>
-
             <a href="https://aws.amazon.com/blogs/mt/author/simatias/" target="_blank" rel="noopener" class="link-card">
               <span class="link-icon">✍</span>
               <span class="link-label">AWS Blog</span>
               <span class="link-url">aws.amazon.com/blogs/mt/author/simatias</span>
             </a>
-
             <a href="https://builder.aws.com/community/@lechu?tab=articles" target="_blank" rel="noopener" class="link-card">
               <span class="link-icon">🔨</span>
               <span class="link-label">AWS Builder</span>
               <span class="link-url">builder.aws.com/community/@lechu</span>
             </a>
-
-            <a href="https://github.com/Lechu77" target="_blank" rel="noopener" class="link-card">
+            <a href="https://github.com/Lechu77" target="_blank" rel="noopener me" class="link-card">
               <span class="link-icon">&lt;/&gt;</span>
               <span class="link-label">GitHub</span>
               <span class="link-url">github.com/Lechu77</span>
             </a>
-
-            <a href="https://lechu.dev" target="_blank" rel="noopener" class="link-card">
+            <a href="https://lechu.dev" target="_blank" rel="noopener me" class="link-card">
               <span class="link-icon">🌐</span>
               <span class="link-label">lechu.dev</span>
               <span class="link-url">Full career profile</span>
@@ -458,7 +379,6 @@
 
     </main>
 
-    <!-- FOOTER -->
     <footer class="footer">
       <p>
         Matías <span class="hl">"Lechu"</span> Siri &mdash;
@@ -471,6 +391,6 @@
 
   </div>
 
-  <script src="assets/theme/js/ninja.js?v=1.1"></script>
+  <script src="assets/theme/js/ninja.js?v=1.2" defer></script>
 </body>
 </html>
