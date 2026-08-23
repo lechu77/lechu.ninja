@@ -149,14 +149,13 @@ function applyLang(lang) {
 }
 
 /* ── Theme ───────────────────────────────────────────────────── */
-function setTheme(dark) {
-  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-  const btn = document.getElementById('theme-toggle');
-  if (btn) {
-    btn.textContent = dark ? '◐ LIGHT' : '◑ DARK';
-    btn.setAttribute('aria-pressed', String(dark));
+function setTheme(themeName) {
+  document.documentElement.setAttribute('data-theme', themeName);
+  const select = document.getElementById('theme-select');
+  if (select) {
+    select.value = themeName;
   }
-  localStorage.setItem('theme', dark ? 'dark' : 'light');
+  localStorage.setItem('theme', themeName);
 }
 
 /* ── Font size ───────────────────────────────────────────────── */
@@ -278,15 +277,14 @@ function initCounters() {
 
 /* ── Init ────────────────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
-  const savedTheme = localStorage.getItem('theme');
-  // Default = dark.
-  setTheme(savedTheme ? savedTheme === 'dark' : true);
+  const savedTheme = localStorage.getItem('theme') || 'dark';
+  setTheme(savedTheme);
 
   applyLang(currentLang);
   applySize(sizeIdx);
 
-  document.getElementById('theme-toggle')?.addEventListener('click', () => {
-    setTheme(document.documentElement.getAttribute('data-theme') === 'light');
+  document.getElementById('theme-select')?.addEventListener('change', (e) => {
+    setTheme(e.target.value);
   });
   document.getElementById('lang-toggle')?.addEventListener('click', () => {
     applyLang(currentLang === 'es' ? 'en' : 'es');

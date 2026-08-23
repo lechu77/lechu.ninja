@@ -66,6 +66,21 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
 
+  <div class="top-utils" role="toolbar" aria-label="Display options" style="position: absolute; top: 1rem; right: 1rem; display: flex; gap: 0.5rem; align-items: center; z-index: 9999;">
+    <label for="theme-select" style="font-size: 0.8em; text-transform: uppercase;">THEME:</label>
+    <select id="theme-select" class="nav-btn" style="appearance: none; padding: 0.2rem 0.5rem; background: var(--bg); color: var(--text); border: 1px solid var(--border); font-family: inherit; font-size: 0.8em; cursor: pointer;">
+      <option value="dark">DEFAULT</option>
+      <option value="siemens">SIEMENS</option>
+      <option value="aws">AWS</option>
+      <option value="amber">AMBER</option>
+      <option value="green">GREEN</option>
+      <option value="white">WHITE</option>
+    </select>
+    <button id="font-dec" class="nav-btn util-btn" aria-label="Decrease font size" title="Decrease font size">A−</button>
+    <button id="font-inc" class="nav-btn util-btn" aria-label="Increase font size" title="Increase font size">A+</button>
+    <button id="lang-toggle" class="nav-btn util-btn lang-btn" aria-label="Toggle language" aria-pressed="false">🌐 ES</button>
+  </div>
+
   <div class="scanlines" aria-hidden="true"></div>
   <div class="crt-flicker" aria-hidden="true"></div>
   <div id="crt-overlay" aria-hidden="true"></div>
@@ -137,13 +152,7 @@
         <a href="#comms" class="nav-btn" data-i18n="nav.comms">COMMS</a>
       </nav>
 
-      <!-- Utilities (separated from section nav) -->
-      <div class="hero-utils" role="toolbar" aria-label="Display options">
-        <button id="font-dec" class="nav-btn util-btn" aria-label="Decrease font size" title="Decrease font size">A−</button>
-        <button id="font-inc" class="nav-btn util-btn" aria-label="Increase font size" title="Increase font size">A+</button>
-        <button id="lang-toggle" class="nav-btn util-btn lang-btn" aria-label="Toggle language" aria-pressed="false">🌐 ES</button>
-        <button id="theme-toggle" class="nav-btn util-btn theme-btn" aria-label="Toggle theme" aria-pressed="true">◐ LIGHT</button>
-      </div>
+
     </header>
 
     <!-- MAIN CONTENT -->
