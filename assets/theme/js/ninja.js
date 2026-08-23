@@ -151,10 +151,17 @@ function applyLang(lang) {
 /* ── Theme ───────────────────────────────────────────────────── */
 function setTheme(themeName) {
   document.documentElement.setAttribute('data-theme', themeName);
-  const select = document.getElementById('theme-select');
-  if (select) {
-    select.value = themeName;
-  }
+  document.querySelectorAll('.theme-btn').forEach(btn => {
+    if (btn.getAttribute('data-theme-id') === themeName) {
+      btn.style.opacity = '1';
+      btn.style.borderColor = 'var(--neon-green)';
+      btn.setAttribute('aria-pressed', 'true');
+    } else {
+      btn.style.opacity = '0.6';
+      btn.style.borderColor = 'transparent';
+      btn.setAttribute('aria-pressed', 'false');
+    }
+  });
   localStorage.setItem('theme', themeName);
 }
 
@@ -283,8 +290,10 @@ document.addEventListener('DOMContentLoaded', () => {
   applyLang(currentLang);
   applySize(sizeIdx);
 
-  document.getElementById('theme-select')?.addEventListener('change', (e) => {
-    setTheme(e.target.value);
+  document.querySelectorAll('.theme-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      setTheme(btn.getAttribute('data-theme-id'));
+    });
   });
   document.getElementById('lang-toggle')?.addEventListener('click', () => {
     applyLang(currentLang === 'es' ? 'en' : 'es');
