@@ -39,3 +39,6 @@ out/
 
 # OS generated
 Desktop.ini
+
+# Ignored assets
+src/
